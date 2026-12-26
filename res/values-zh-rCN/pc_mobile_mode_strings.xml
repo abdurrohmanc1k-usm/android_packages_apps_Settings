@@ -26,6 +26,12 @@
     <string name="pc_mobile_mode_arm_title">显示为 ARM 处理器的应用</string>
     <string name="pc_mobile_mode_arm_summary">适用于拒绝在电脑上运行的游戏。如果应用无法打开，请在此处移除。</string>
     <string name="pc_mobile_mode_arm_inactive">此应用识别为本电脑时无效</string>
+    <string name="pc_mobile_mode_gpu_title">显示为手机 GPU 的应用</string>
+    <string name="pc_mobile_mode_gpu_summary">适用于拒绝使用电脑显卡运行的游戏。如果应用无法打开，请在此处移除。</string>
+    <string name="pc_mobile_mode_arm_all_title">所有应用都显示为 ARM 处理器</string>
+    <string name="pc_mobile_mode_arm_all_summary">适用于所有使用该设备的应用。</string>
+    <string name="pc_mobile_mode_gpu_all_title">所有应用都显示为手机 GPU</string>
+    <string name="pc_mobile_mode_gpu_all_summary">适用于所有使用该设备的应用。</string>
     <string name="pc_mobile_mode_fields_title">设备详情</string>
     <string name="pc_mobile_mode_fields_note">错误的值可能导致无法登录 Google。可用“重置”撤销更改。</string>
     <string name="pc_mobile_mode_field_brand">品牌</string>
