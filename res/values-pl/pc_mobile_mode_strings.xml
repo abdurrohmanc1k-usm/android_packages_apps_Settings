@@ -26,6 +26,12 @@
     <string name="pc_mobile_mode_arm_title">Aplikacje rozpoznające procesor ARM</string>
     <string name="pc_mobile_mode_arm_summary">Dla gier, które nie uruchamiają się na komputerze. Jeśli aplikacja przestanie się uruchamiać, usuń ją z tej listy.</string>
     <string name="pc_mobile_mode_arm_inactive">Bez efektu, gdy aplikacja rozpoznaje ten komputer</string>
+    <string name="pc_mobile_mode_gpu_title">Aplikacje rozpoznające procesor graficzny telefonu</string>
+    <string name="pc_mobile_mode_gpu_summary">Dla gier, które nie uruchamiają się z kartą graficzną komputera. Jeśli aplikacja przestanie się uruchamiać, usuń ją z tej listy.</string>
+    <string name="pc_mobile_mode_arm_all_title">Wszystkie aplikacje rozpoznają procesor ARM</string>
+    <string name="pc_mobile_mode_arm_all_summary">Dotyczy każdej aplikacji, która otrzymuje urządzenie.</string>
+    <string name="pc_mobile_mode_gpu_all_title">Wszystkie aplikacje rozpoznają procesor graficzny telefonu</string>
+    <string name="pc_mobile_mode_gpu_all_summary">Dotyczy każdej aplikacji, która otrzymuje urządzenie.</string>
     <string name="pc_mobile_mode_fields_title">Szczegóły urządzenia</string>
     <string name="pc_mobile_mode_fields_note">Nieprawidłowa wartość może uniemożliwić logowanie do Google. Użyj opcji Resetuj, aby cofnąć zmiany.</string>
     <string name="pc_mobile_mode_field_brand">Marka</string>

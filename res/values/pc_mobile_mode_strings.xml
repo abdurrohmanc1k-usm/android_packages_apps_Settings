@@ -26,6 +26,12 @@
     <string name="pc_mobile_mode_arm_title">Apps that see an ARM processor</string>
     <string name="pc_mobile_mode_arm_summary">For games that refuse to run on a PC. If an app stops opening, remove it here.</string>
     <string name="pc_mobile_mode_arm_inactive">No effect while this app sees this PC</string>
+    <string name="pc_mobile_mode_gpu_title">Apps that see a phone GPU</string>
+    <string name="pc_mobile_mode_gpu_summary">For games that refuse to run on a PC graphics card. If an app stops opening, remove it here.</string>
+    <string name="pc_mobile_mode_arm_all_title">Every app sees an ARM processor</string>
+    <string name="pc_mobile_mode_arm_all_summary">Applies to every app that gets the device.</string>
+    <string name="pc_mobile_mode_gpu_all_title">Every app sees a phone GPU</string>
+    <string name="pc_mobile_mode_gpu_all_summary">Applies to every app that gets the device.</string>
     <string name="pc_mobile_mode_fields_title">Device details</string>
     <string name="pc_mobile_mode_fields_note">A wrong value can stop Google sign-in. Use Reset to undo your changes.</string>
     <string name="pc_mobile_mode_field_brand">Brand</string>

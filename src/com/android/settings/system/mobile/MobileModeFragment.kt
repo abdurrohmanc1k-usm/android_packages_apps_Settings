@@ -60,6 +60,8 @@ class MobileModeFragment : DashboardFragment() {
 
     private val armApps by lazy { ArmApps() }
 
+    private val gpuApps by lazy { GpuApps() }
+
     // A LineageOS for PCs page: no metrics category of its own.
     override fun getMetricsCategory(): Int = SettingsEnums.PAGE_UNKNOWN
 
@@ -76,6 +78,17 @@ class MobileModeFragment : DashboardFragment() {
         findPreference<ListPreference>(KEY_APPS_MODE)?.setOnPreferenceChangeListener { _, value ->
             controller.setAllApps(value == MODE_ALL)
             drawMode()
+            drawAllSwitches()
+            drawApps()
+            true
+        }
+        findPreference<SwitchPreferenceCompat>(KEY_ARM_ALL)?.setOnPreferenceChangeListener { _, value ->
+            controller.setArmAbiAll(value as Boolean)
+            drawApps()
+            true
+        }
+        findPreference<SwitchPreferenceCompat>(KEY_GPU_ALL)?.setOnPreferenceChangeListener { _, value ->
+            controller.setGpuAll(value as Boolean)
             drawApps()
             true
         }
@@ -92,12 +105,26 @@ class MobileModeFragment : DashboardFragment() {
         drawProfiles()
         drawFields()
         drawMode()
+        drawAllSwitches()
         drawApps()
+    }
+
+    // The "every app" switches only mean something with "All apps".
+    private fun drawAllSwitches() {
+        findPreference<SwitchPreferenceCompat>(KEY_ARM_ALL)?.apply {
+            isVisible = controller.isAllApps
+            isChecked = controller.isArmAbiAll
+        }
+        findPreference<SwitchPreferenceCompat>(KEY_GPU_ALL)?.apply {
+            isVisible = controller.isAllApps
+            isChecked = controller.isGpuAll
+        }
     }
 
     private fun drawApps() {
         drawList(KEY_APPS, appList)
         drawList(KEY_ARM_APPS, armApps)
+        drawList(KEY_GPU_APPS, gpuApps)
     }
 
     private fun drawSwitch() {
@@ -359,7 +386,7 @@ class MobileModeFragment : DashboardFragment() {
         override fun fixedRows() = emptyList<String>()
 
         override fun rowSummary(pkg: String) =
-            if (isTarget(pkg)) R.string.pc_mobile_mode_extra_summary
+            if (isActive(pkg)) R.string.pc_mobile_mode_extra_summary
             else R.string.pc_mobile_mode_arm_inactive
 
         override fun read(): Set<String> = controller.armAbiPackages
@@ -368,14 +395,45 @@ class MobileModeFragment : DashboardFragment() {
 
         override fun canAdd(app: ApplicationInfo) = isTarget(app)
 
-        private fun isTarget(pkg: String): Boolean = try {
-            isTarget(requireContext().packageManager.getApplicationInfo(pkg, 0))
+        private fun isActive(pkg: String): Boolean = try {
+            val app = requireContext().packageManager.getApplicationInfo(pkg, 0)
+            controller.isArmAbiTarget(pkg, (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0)
         } catch (e: PackageManager.NameNotFoundException) {
             false
         }
 
         private fun isTarget(app: ApplicationInfo): Boolean = controller.isTarget(
             app.packageName, (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0)
+    }
+
+    /**
+     * Apps that also see a phone GPU (#636). Same rules as [ArmApps]: only the apps that get the
+     * device can be added; a listed app that no longer gets it says so.
+     */
+    private inner class GpuApps : PackageList {
+        override val title = R.string.pc_mobile_mode_gpu_title
+        override val fixedSummary = R.string.pc_mobile_mode_extra_summary
+        override val note = R.string.pc_mobile_mode_gpu_summary
+
+        override fun fixedRows() = emptyList<String>()
+
+        override fun rowSummary(pkg: String) =
+            if (isActive(pkg)) R.string.pc_mobile_mode_extra_summary
+            else R.string.pc_mobile_mode_arm_inactive
+
+        override fun read(): Set<String> = controller.gpuPackages
+
+        override fun save(packages: Set<String>) = controller.setGpuPackages(packages)
+
+        override fun canAdd(app: ApplicationInfo) = controller.isTarget(
+            app.packageName, (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0)
+
+        private fun isActive(pkg: String): Boolean = try {
+            val app = requireContext().packageManager.getApplicationInfo(pkg, 0)
+            controller.isGpuTarget(pkg, (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0)
+        } catch (e: PackageManager.NameNotFoundException) {
+            false
+        }
     }
 
     companion object {
@@ -413,6 +471,9 @@ class MobileModeFragment : DashboardFragment() {
         )
         private const val KEY_APPS = "pc_mobile_mode_apps"
         private const val KEY_ARM_APPS = "pc_mobile_mode_arm_apps"
+        private const val KEY_GPU_APPS = "pc_mobile_mode_gpu_apps"
+        private const val KEY_ARM_ALL = "pc_mobile_mode_arm_all"
+        private const val KEY_GPU_ALL = "pc_mobile_mode_gpu_all"
 
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER: BaseSearchIndexProvider =

@@ -52,9 +52,28 @@
         android:key="pc_mobile_mode_apps"
         android:title="@string/pc_mobile_mode_apps_title" />
 
+    <!-- Shown only with "All apps" (MobileModeFragment); off by default. -->
+    <SwitchPreferenceCompat
+        android:key="pc_mobile_mode_arm_all"
+        android:title="@string/pc_mobile_mode_arm_all_title"
+        android:summary="@string/pc_mobile_mode_arm_all_summary"
+        android:persistent="false" />
+
     <!-- Apps that also see an ARM processor (#455); filled by MobileModeFragment. -->
     <PreferenceCategory
         android:key="pc_mobile_mode_arm_apps"
         android:title="@string/pc_mobile_mode_arm_title" />
+
+    <!-- Shown only with "All apps" (MobileModeFragment); off by default. -->
+    <SwitchPreferenceCompat
+        android:key="pc_mobile_mode_gpu_all"
+        android:title="@string/pc_mobile_mode_gpu_all_title"
+        android:summary="@string/pc_mobile_mode_gpu_all_summary"
+        android:persistent="false" />
+
+    <!-- Apps that also see a phone GPU (#636); filled by MobileModeFragment. -->
+    <PreferenceCategory
+        android:key="pc_mobile_mode_gpu_apps"
+        android:title="@string/pc_mobile_mode_gpu_title" />
 
 </PreferenceScreen>
