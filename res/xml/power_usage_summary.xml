@@ -23,6 +23,7 @@
 
     <com.android.settingslib.widget.UsageProgressBarPreference
         android:key="battery_header"
+        android:order="-3"
         android:title="@string/summary_placeholder"
         android:selectable="false"
         android:paddingBottom="0px"
@@ -30,6 +31,7 @@
 
     <com.android.settings.fuelgauge.BatteryHeaderTextPreference
         android:key="battery_header_text"
+        android:order="-2"
         android:selectable="false"
         settings:controller="com.android.settings.fuelgauge.BatteryHeaderTextPreferenceController" />
 
