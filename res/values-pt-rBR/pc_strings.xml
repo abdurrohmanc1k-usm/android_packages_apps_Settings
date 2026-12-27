@@ -133,6 +133,7 @@
     <string name="pc_touchpad_scroll_speed_make_slower_desc">Rolar mais devagar</string>
     <string name="pc_touchpad_three_finger_swipe_desks">Voltar nos apps, trocar de área de trabalho fora deles</string>
     <string name="pc_touchpad_three_finger_swipe_back">Voltar</string>
+    <string name="pc_touchpad_three_finger_swipe_switch">Trocar de área de trabalho</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">Log de inicialização</string>
     <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia. Desligado, aparece a animação do LineageOS.</string>

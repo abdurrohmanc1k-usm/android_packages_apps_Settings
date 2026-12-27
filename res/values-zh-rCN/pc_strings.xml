@@ -141,6 +141,7 @@
     <string name="pc_touchpad_three_finger_swipe_title">三指左右滑动</string>
     <string name="pc_touchpad_three_finger_swipe_desks">在应用中返回，在应用外切换桌面</string>
     <string name="pc_touchpad_three_finger_swipe_back">返回</string>
+    <string name="pc_touchpad_three_finger_swipe_switch">切换桌面</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">启动日志</string>
     <string name="pc_bootlog_summary">开机时显示系统日志。关闭时则显示 LineageOS 启动动画。</string>
