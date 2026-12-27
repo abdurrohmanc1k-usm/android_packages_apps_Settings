@@ -64,6 +64,14 @@
         settings:controller="com.android.settings.inputmethod.TouchpadThreeFingerSwipePreferenceController"
         android:order="38"/>
 
+    <!-- PC: four fingers left or right switch desks (TouchpadFourFingerDesksPreferenceController). -->
+    <SwitchPreferenceCompat
+        android:key="pc_touchpad_four_finger_desks"
+        android:title="@string/pc_touchpad_four_finger_desks_title"
+        android:summary="@string/pc_touchpad_four_finger_desks_summary"
+        settings:controller="com.android.settings.inputmethod.TouchpadFourFingerDesksPreferenceController"
+        android:order="39"/>
+
     <com.android.settings.widget.SeekBarPreference
         android:key="touchpad_pointer_speed"
         android:title="@string/trackpad_pointer_speed"

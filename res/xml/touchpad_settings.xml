@@ -64,6 +64,14 @@
         settings:controller="com.android.settings.inputmethod.TouchpadThreeFingerSwipePreferenceController"
         android:order="37"/>
 
+    <!-- PC: four fingers left or right switch desks (TouchpadFourFingerDesksPreferenceController). -->
+    <SwitchPreferenceCompat
+        android:key="pc_touchpad_four_finger_desks"
+        android:title="@string/pc_touchpad_four_finger_desks_title"
+        android:summary="@string/pc_touchpad_four_finger_desks_summary"
+        settings:controller="com.android.settings.inputmethod.TouchpadFourFingerDesksPreferenceController"
+        android:order="38"/>
+
     <Preference
         android:fragment="com.android.settings.inputmethod.ActionCornerFragment"
         android:key="action_corners"

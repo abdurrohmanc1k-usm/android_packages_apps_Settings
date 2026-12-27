@@ -344,4 +344,7 @@
     <string name="pc_startup_sound_screen_reader">With a screen reader</string>
     <string name="pc_startup_sound_always">Always</string>
     <string name="pc_startup_sound_never">Never</string>
+    <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
+    <string name="pc_touchpad_four_finger_desks_title">Four-finger swipe switches desks</string>
+    <string name="pc_touchpad_four_finger_desks_summary">Left or right switches to the next desk. Off keeps Quick Switch.</string>
 </resources>
