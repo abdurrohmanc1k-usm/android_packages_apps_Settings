@@ -307,4 +307,7 @@
     <string name="pc_startup_sound_screen_reader">Com leitor de tela</string>
     <string name="pc_startup_sound_always">Sempre</string>
     <string name="pc_startup_sound_never">Nunca</string>
+    <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
+    <string name="pc_touchpad_four_finger_desks_title">Deslizar com quatro dedos alterna áreas de trabalho</string>
+    <string name="pc_touchpad_four_finger_desks_summary">Para os lados, vai para a área de trabalho vizinha. Desligado, usa a troca rápida.</string>
 </resources>

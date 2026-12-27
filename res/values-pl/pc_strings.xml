@@ -283,4 +283,7 @@
     <string name="pc_startup_sound_screen_reader">Z czytnikiem ekranu</string>
     <string name="pc_startup_sound_always">Zawsze</string>
     <string name="pc_startup_sound_never">Nigdy</string>
+    <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
+    <string name="pc_touchpad_four_finger_desks_title">Przesunięcie czterema palcami przełącza pulpity</string>
+    <string name="pc_touchpad_four_finger_desks_summary">W lewo lub w prawo przechodzi do sąsiedniego pulpitu. Wyłączone zostawia szybkie przełączanie.</string>
 </resources>

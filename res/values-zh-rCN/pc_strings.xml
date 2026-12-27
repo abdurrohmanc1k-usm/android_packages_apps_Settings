@@ -326,4 +326,7 @@
     <string name="pc_startup_sound_screen_reader">使用屏幕阅读器时</string>
     <string name="pc_startup_sound_always">始终</string>
     <string name="pc_startup_sound_never">从不</string>
+    <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
+    <string name="pc_touchpad_four_finger_desks_title">四指滑动切换桌面</string>
+    <string name="pc_touchpad_four_finger_desks_summary">左右滑动切换到相邻桌面。关闭时使用快速切换。</string>
 </resources>
