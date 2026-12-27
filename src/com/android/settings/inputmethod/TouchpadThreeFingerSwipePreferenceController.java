@@ -39,6 +39,7 @@ public class TouchpadThreeFingerSwipePreferenceController extends BasePreference
     static final String SETTING = "pc_touchpad_three_finger_horizontal";
     static final String DESKS = "desks";
     static final String BACK = "back";
+    static final String SWITCH = "switch";
 
     public TouchpadThreeFingerSwipePreferenceController(@NonNull Context context,
             @NonNull String key) {
@@ -60,8 +61,9 @@ public class TouchpadThreeFingerSwipePreferenceController extends BasePreference
         preference.setEntries(new CharSequence[] {
                 mContext.getString(R.string.pc_touchpad_three_finger_swipe_desks),
                 mContext.getString(R.string.pc_touchpad_three_finger_swipe_back),
+                mContext.getString(R.string.pc_touchpad_three_finger_swipe_switch),
         });
-        preference.setEntryValues(new CharSequence[] {DESKS, BACK});
+        preference.setEntryValues(new CharSequence[] {DESKS, BACK, SWITCH});
     }
 
     @Override
@@ -74,7 +76,7 @@ public class TouchpadThreeFingerSwipePreferenceController extends BasePreference
 
     @Override
     public boolean onPreferenceChange(@NonNull Preference preference, Object newValue) {
-        String choice = BACK.equals(newValue) ? BACK : DESKS;
+        String choice = toChoice(newValue);
         Settings.Secure.putString(mContext.getContentResolver(), SETTING, choice);
         updateState(preference);
         return true;
@@ -87,6 +89,10 @@ public class TouchpadThreeFingerSwipePreferenceController extends BasePreference
 
     private String readChoice() {
         String choice = Settings.Secure.getString(mContext.getContentResolver(), SETTING);
-        return BACK.equals(choice) ? BACK : DESKS;
+        return toChoice(choice);
+    }
+
+    private static String toChoice(Object value) {
+        return BACK.equals(value) || SWITCH.equals(value) ? (String) value : DESKS;
     }
 }

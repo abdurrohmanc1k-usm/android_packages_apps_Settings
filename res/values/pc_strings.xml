@@ -149,6 +149,7 @@
     <string name="pc_touchpad_scroll_speed_make_slower_desc">Make scrolling slower</string>
     <string name="pc_touchpad_three_finger_swipe_desks">Go back in apps, switch desks outside them</string>
     <string name="pc_touchpad_three_finger_swipe_back">Go back</string>
+    <string name="pc_touchpad_three_finger_swipe_switch">Switch desks</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">Boot log</string>
     <string name="pc_bootlog_summary">Show the system log while the computer starts. Off, the LineageOS animation shows instead.</string>

@@ -127,6 +127,7 @@
     <string name="pc_touchpad_scroll_speed_make_slower_desc">Spowolnij przewijanie</string>
     <string name="pc_touchpad_three_finger_swipe_desks">Cofaj w aplikacjach, poza nimi przełączaj pulpity</string>
     <string name="pc_touchpad_three_finger_swipe_back">Cofnij</string>
+    <string name="pc_touchpad_three_finger_swipe_switch">Przełączaj pulpity</string>
     <string name="pc_bootlog_title">Dziennik rozruchu</string>
     <string name="pc_bootlog_summary">Wyświetlaj dziennik systemowy podczas uruchamiania komputera. Po wyłączeniu wyświetlana jest animacja LineageOS.</string>
     <string name="pc_allow_old_apps_title">Instalowanie starszych aplikacji</string>
