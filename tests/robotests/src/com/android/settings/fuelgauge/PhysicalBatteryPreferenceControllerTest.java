@@ -19,10 +19,17 @@ package com.android.settings.fuelgauge;
 import static com.google.common.truth.Truth.assertThat;
 
 import android.content.Context;
+import android.util.TypedValue;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.ProgressBar;
+import android.widget.TextView;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
+import androidx.preference.PreferenceViewHolder;
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.filters.SmallTest;
 
@@ -64,6 +71,10 @@ public class PhysicalBatteryPreferenceControllerTest {
     }
 
     private void publish(int count, int capacity) {
+        publish(count, capacity, capacity);
+    }
+
+    private void publish(int count, int firstCapacity, int otherCapacity) {
         Map<String, String> properties = new HashMap<>();
 
         mGeneration += 2;
@@ -79,6 +90,7 @@ public class PhysicalBatteryPreferenceControllerTest {
             properties.put(base + "name", "BAT" + (i + 1));
             properties.put(base + "status", "Discharging");
 
+            int capacity = i == 0 ? firstCapacity : otherCapacity;
             if (capacity >= 0) {
                 properties.put(base + "capacity",
                         Integer.toString(capacity));
@@ -111,6 +123,87 @@ public class PhysicalBatteryPreferenceControllerTest {
     private Preference progress(int index) {
         return mScreen.findPreference(
                 KEY + "_BAT" + index + "_progress");
+    }
+
+    private int pixels(int unit, int value) {
+        return Math.round(TypedValue.applyDimension(
+                unit, value, mContext.getResources().getDisplayMetrics()));
+    }
+
+    private View bindRow(Preference preference) {
+        FrameLayout parent = new FrameLayout(mContext);
+        View row = LayoutInflater.from(mContext).inflate(
+                preference.getLayoutResource(), parent, false);
+        parent.addView(row);
+        preference.onBindViewHolder(PreferenceViewHolder.createInstanceForTests(row));
+        int width = pixels(TypedValue.COMPLEX_UNIT_DIP, 360);
+        parent.measure(View.MeasureSpec.makeMeasureSpec(width, View.MeasureSpec.EXACTLY),
+                View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
+        parent.layout(0, 0, width, parent.getMeasuredHeight());
+        return row;
+    }
+
+    @Test
+    public void bothPacks_showCompactPercentagesAndDistinctLevels() {
+        publish(2, 87, 43);
+        section().setExpanded(true);
+        PhysicalBatteryFormatter formatter = new PhysicalBatteryFormatter(mContext);
+        for (int i = 1; i <= 2; i++) {
+            View row = bindRow(progress(i));
+            TextView title = row.findViewById(android.R.id.title);
+            TextView summary = row.findViewById(android.R.id.summary);
+            int level = i == 1 ? 87 : 43;
+            assertThat(title.getText().toString()).isEqualTo(formatter.percent((double) level));
+            assertThat(title.getTextSize()).isWithin(0.51f).of(
+                    (float) pixels(TypedValue.COMPLEX_UNIT_SP, 20));
+            assertThat(summary.getText().toString()).contains("BAT" + i);
+        }
+    }
+
+    @Test
+    public void bothPacks_haveFiveDpBarsWithIndependentProgress() {
+        publish(2, 87, 43);
+        section().setExpanded(true);
+        for (int i = 1; i <= 2; i++) {
+            ProgressBar bar = bindRow(progress(i)).findViewById(android.R.id.progress);
+            assertThat(bar.getVisibility()).isEqualTo(View.VISIBLE);
+            assertThat(bar.getWidth()).isGreaterThan(0);
+            assertThat(bar.getHeight()).isEqualTo(pixels(TypedValue.COMPLEX_UNIT_DIP, 5));
+            assertThat(bar.isIndeterminate()).isFalse();
+            assertThat(bar.getMax()).isEqualTo(100);
+            assertThat(bar.getProgress()).isEqualTo(i == 1 ? 87 : 43);
+        }
+    }
+
+    @Test
+    public void gap_measuresSixteenDpWithDetailsCollapsedAndExpanded() {
+        publish(2);
+        section().setExpanded(true);
+        Preference gap = mScreen.findPreference(KEY + "_before_totals");
+        int expected = pixels(TypedValue.COMPLEX_UNIT_DIP, 16);
+        assertThat(bindRow(gap).getHeight()).isEqualTo(expected);
+        battery(2).setExpanded(true);
+        assertThat(bindRow(gap).getHeight()).isEqualTo(expected);
+        assertThat(gap.isSelectable()).isFalse();
+    }
+
+    @Test
+    public void recycledBar_recoversFromUnknownCapacityWithoutStaleProgress() {
+        publish(2, 87, 43);
+        section().setExpanded(true);
+        View row = bindRow(progress(2));
+        PreferenceViewHolder holder = PreferenceViewHolder.createInstanceForTests(row);
+        ProgressBar bar = row.findViewById(android.R.id.progress);
+        assertThat(bar.getProgress()).isEqualTo(43);
+        publish(2, 87, -1);
+        progress(2).onBindViewHolder(holder);
+        assertThat(bar.isIndeterminate()).isTrue();
+        publish(2, 87, 0);
+        progress(2).onBindViewHolder(holder);
+        assertThat(bar.isIndeterminate()).isFalse();
+        assertThat(bar.getProgress()).isEqualTo(0);
+        progress(1).onBindViewHolder(holder);
+        assertThat(bar.getProgress()).isEqualTo(87);
     }
 
     @Test
