@@ -169,6 +169,7 @@
     <string name="pc_hotspot_password_invalid">Użyj od 8 do 63 znaków.</string>
     <string name="pc_scale_title">Skalowanie</string>
     <string name="pc_scale_auto">Automatyczne</string>
+    <string name="pc_scale_custom">Niestandardowe (%1$d dpi)</string>
     <string name="pc_resolution_title">Rozdzielczość</string>
     <string name="pc_refresh_rate_title">Częstotliwość odświeżania</string>
     <string name="pc_external_only_title">Używaj tylko zewnętrznego ekranu</string>

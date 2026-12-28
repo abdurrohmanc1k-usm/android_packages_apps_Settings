@@ -184,6 +184,7 @@
     <!-- Tela: escala (PcScaleSettings) e resolução (PcResolutionSettings) -->
     <string name="pc_scale_title">Escala</string>
     <string name="pc_scale_auto">Automática</string>
+    <string name="pc_scale_custom">Personalizada (%1$d dpi)</string>
     <string name="pc_scale_percent">%s%%</string>
     <string name="pc_resolution_title">Resolução</string>
     <string name="pc_refresh_rate_title">Taxa de atualização</string>
