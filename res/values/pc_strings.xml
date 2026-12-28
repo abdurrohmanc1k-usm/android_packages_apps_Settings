@@ -363,11 +363,14 @@
 
     <!-- Settings > System > Graphics: NVIDIA options, only when nouveau drives a GPU -->
     <string name="pc_graphics_title">Graphics</string>
-    <string name="pc_graphics_summary">NVIDIA options</string>
+    <string name="pc_graphics_summary">Graphics card options</string>
+    <string name="pc_graphics_summary_intel">Intel graphics options</string>
     <string name="pc_gpu_reclock_title">NVIDIA reclocking</string>
     <string name="pc_gpu_reclock_summary">Runs GeForce GTX 600 and 700 cards at full speed. Uses more power.</string>
     <string name="pc_gpu_nvk_older_title">Vulkan on older NVIDIA cards</string>
     <string name="pc_gpu_nvk_older_summary">Turns on Vulkan for GeForce GTX 600 to GTX 10 cards. Applies after a restart.</string>
     <string name="pc_gpu_zink_title">OpenGL through Zink</string>
     <string name="pc_gpu_zink_summary">Draws OpenGL with Vulkan on GeForce RTX 20 to 40 and GTX 16 cards. Applies after a restart.</string>
+    <string name="pc_gpu_hasvk_gen7_title">Vulkan on Intel HD 2500 to 5000</string>
+    <string name="pc_gpu_hasvk_gen7_summary">Turns on Vulkan for Intel HD 2500 to 5000 graphics. Some games may close with it on. Applies after a restart.</string>
 </resources>

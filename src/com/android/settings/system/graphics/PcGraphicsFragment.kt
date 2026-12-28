@@ -24,8 +24,9 @@ import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settingslib.search.SearchIndexable
 
 /**
- * Settings > System > Graphics: the NVIDIA options for GPUs nouveau drives (see
- * [PcNouveauPropertyPreferenceController]). Without nouveau the page and its entry are hidden.
+ * Settings > System > Graphics: the NVIDIA options for GPUs nouveau drives, and Vulkan on Intel Gen7
+ * graphics when it is offered (see [PcGpuPropertyPreferenceController]). Without either the page
+ * and its entry are hidden.
  */
 @SearchIndexable
 class PcGraphicsFragment : DashboardFragment() {
@@ -43,7 +44,7 @@ class PcGraphicsFragment : DashboardFragment() {
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER: BaseSearchIndexProvider =
             object : BaseSearchIndexProvider(R.xml.pc_graphics_settings) {
-                override fun isPageSearchEnabled(context: Context): Boolean = PcNouveau.isPresent()
+                override fun isPageSearchEnabled(context: Context): Boolean = PcGpuOptions.hasAny()
             }
     }
 }
