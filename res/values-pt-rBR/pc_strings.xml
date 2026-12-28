@@ -35,6 +35,8 @@
     <string name="pc_heads_up_follow_bar_summary">Mostra as notificações novas acima da barra, na parte de baixo da tela.</string>
     <string name="pc_bar_hide_button_title">Botão de ocultar</string>
     <string name="pc_bar_hide_button_summary">Adiciona um botão ao lado de Voltar, Início e Visão geral que oculta a barra de tarefas.</string>
+    <string name="pc_taskbar_folders_title">Pastas de apps na barra de tarefas</string>
+    <string name="pc_taskbar_folders_summary">Solte um app sobre outro app fixado para criar uma pasta.</string>
     <string name="pc_taskbar_autohide_title">Ocultar a barra de tarefas automaticamente</string>
     <string name="pc_taskbar_autohide_summary">Esconde a barra de tarefas até o ponteiro chegar à borda de baixo da tela. Na barra única e no layout clássico, a barra inteira some.</string>
     <string name="pc_top_bar_autohide_title">Ocultar a barra superior automaticamente</string>

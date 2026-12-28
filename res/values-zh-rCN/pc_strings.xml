@@ -39,6 +39,8 @@
     <string name="pc_heads_up_follow_bar_summary">在屏幕底部的任务栏上方显示新通知。</string>
     <string name="pc_bar_hide_button_title">隐藏按钮</string>
     <string name="pc_bar_hide_button_summary">在返回、主页和概览按钮旁添加用于隐藏任务栏的按钮。</string>
+    <string name="pc_taskbar_folders_title">任务栏应用文件夹</string>
+    <string name="pc_taskbar_folders_summary">将应用拖放到另一个固定应用上即可创建文件夹。</string>
     <string name="pc_taskbar_autohide_title">自动隐藏任务栏</string>
     <string name="pc_taskbar_autohide_summary">自动隐藏任务栏，将指针移至屏幕底部边缘时显示。在单栏和经典布局下，整个栏都会隐藏。</string>
     <string name="pc_top_bar_autohide_title">自动隐藏顶部栏</string>
