@@ -122,3 +122,14 @@ class PcTopBarAutoHidePreferenceController(context: Context, preferenceKey: Stri
         private const val SINGLE_BAR = PcBarLayoutPreferenceController.SINGLE_BAR
     }
 }
+
+/**
+ * The bars that auto hide do so only while a window fills the screen, with a slide (Settings.Secure
+ * pc_autohide_maximized_only, off when unset: they hide over anything). One value for the taskbar
+ * and the top bar of every display. It has no effect while no bar auto hides.
+ */
+class PcAutoHideMaximizedPreferenceController(context: Context, preferenceKey: String) :
+    PcBarAutoHidePreferenceController(context, preferenceKey, "pc_autohide_maximized_only") {
+
+    override fun getAvailabilityStatus(): Int = AVAILABLE
+}

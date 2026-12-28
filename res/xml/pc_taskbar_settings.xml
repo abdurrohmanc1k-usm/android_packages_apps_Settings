@@ -120,6 +120,14 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcTopBarAutoHidePreferenceController" />
 
+        <!-- For both bars, on every display. -->
+        <SwitchPreferenceCompat
+            android:key="pc_autohide_maximized_only"
+            android:title="@string/pc_autohide_maximized_title"
+            android:summary="@string/pc_autohide_maximized_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcAutoHideMaximizedPreferenceController" />
+
         <SwitchPreferenceCompat
             android:key="pc_ui_blur"
             android:title="@string/pc_ui_blur_title"

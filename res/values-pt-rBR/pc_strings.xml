@@ -41,6 +41,8 @@
     <string name="pc_taskbar_autohide_summary">Esconde a barra de tarefas até o ponteiro chegar à borda de baixo da tela. Na barra única e no layout clássico, a barra inteira some.</string>
     <string name="pc_top_bar_autohide_title">Ocultar a barra superior automaticamente</string>
     <string name="pc_top_bar_autohide_summary">Esconde a barra superior até o ponteiro chegar à borda de cima da tela.</string>
+    <string name="pc_autohide_maximized_title">Ocultar só com janela maximizada</string>
+    <string name="pc_autohide_maximized_summary">Uma barra com ocultação automática fica visível até uma janela ocupar a tela inteira, e aparece e some deslizando.</string>
     <string name="pc_ui_blur_title">Transparência e desfoque</string>
     <string name="pc_ui_blur_summary">Barra de tarefas, barra superior, painéis e biblioteca de apps translúcidos, com o fundo desfocado</string>
     <string name="pc_ui_blur_summary_paused">Pausado pela Economia de bateria ou por Reduzir efeitos de desfoque</string>
