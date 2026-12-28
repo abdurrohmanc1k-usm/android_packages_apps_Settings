@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Mobile data of the PC's built-in modem (device/pc/pc_x86_64/modem) -->
+<resources>
+    <string name="pc_modem_title">Мобильные данные</string>
+    <string name="pc_modem_summary">Модем LTE и GPS, встроенные в этот ПК</string>
+    <string name="pc_modem_switch_title">Мобильные данные</string>
+    <string name="pc_modem_switch_summary">Использовать модем, когда Wi-Fi и Ethernet недоступны.</string>
+    <string name="pc_modem_apn_title">Имя точки доступа (APN)</string>
+    <string name="pc_modem_apn_automatic">Автоматически</string>
+    <string name="pc_modem_apn_hint">Пусто для автоматического</string>
+    <string name="pc_modem_apn_save">Сохранить</string>
+    <string name="pc_modem_apn_reset">Сбросить</string>
+    <string name="pc_modem_apn_field" translatable="false">APN</string>
+    <string name="pc_modem_apn_user">Имя пользователя</string>
+    <string name="pc_modem_apn_password">Пароль</string>
+    <string name="pc_modem_apn_auth">Тип аутентификации</string>
+    <string name="pc_modem_apn_mcc" translatable="false">MCC</string>
+    <string name="pc_modem_apn_mcc_hint">Пусто для любой SIM-карты</string>
+    <string name="pc_modem_apn_mnc" translatable="false">MNC</string>
+    <string name="pc_modem_apn_type">Тип APN</string>
+    <string name="pc_modem_apn_type_hint">Пусто или default для мобильных данных</string>
+    <string name="pc_modem_apn_protocol">Протокол APN</string>
+    <string name="pc_modem_apn_roaming_protocol">Протокол APN в роуминге</string>
+    <!-- In the order of PcModemAccessPoint.AUTH_VALUES. -->
+    <string-array name="pc_modem_apn_auth_entries">
+        <item>Автоматически</item>
+        <item>Нет</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP или CHAP</item>
+    </string-array>
+    <!-- In the order of PcModemAccessPoint.PROTOCOL_VALUES. -->
+    <string-array name="pc_modem_apn_protocol_entries">
+        <item>Автоматически</item>
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string name="pc_modem_status_title">Состояние</string>
+    <string name="pc_modem_state_absent">Модем не найден.</string>
+    <string name="pc_modem_state_starting">Запуск модема.</string>
+    <string name="pc_modem_state_no_sim">Нет SIM-карты. Вставьте SIM-карту.</string>
+    <string name="pc_modem_state_sim_locked">SIM-карта заблокирована PIN-кодом. Снимите PIN-код в телефоне и вставьте карту снова.</string>
+    <string name="pc_modem_state_sim_error">SIM-карта не принята. Проверьте или замените SIM-карту.</string>
+    <string name="pc_modem_state_radio_off">Переключатель беспроводной связи выключен. Включите его.</string>
+    <string name="pc_modem_state_disabled">Мобильные данные выключены.</string>
+    <string name="pc_modem_state_searching">Поиск сети.</string>
+    <string name="pc_modem_state_denied">Сеть отклонила эту SIM-карту. Обратитесь к оператору.</string>
+    <string name="pc_modem_state_connecting">Подключение.</string>
+    <string name="pc_modem_state_connected">Подключено к %1$s.</string>
+    <string name="pc_modem_state_connected_plain">Подключено.</string>
+    <string name="pc_modem_state_failed">Не удалось подключиться. Проверьте APN.</string>
+    <string name="pc_modem_state_gps_only">Мобильные данные на этом модеме недоступны. GPS может по-прежнему работать.</string>
+    <string name="pc_modem_gps_title">GPS</string>
+    <string name="pc_modem_gps_off">Не активен</string>
+    <string name="pc_modem_gps_starting">Запуск</string>
+    <string name="pc_modem_gps_streaming">Получение данных от модема</string>
+    <string name="pc_modem_gps_failed">Нет данных от модема.</string>
+</resources>
