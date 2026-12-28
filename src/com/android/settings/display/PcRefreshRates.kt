@@ -25,9 +25,10 @@ import android.view.Display
  * The refresh rates of the internal display (Settings > Display > Refresh rate).
  *
  * They are the modes the composer reports for the resolution in use, one per rounded rate. A rate
- * is applied twice: as the display's preferred mode, so the panel really switches to it, and as
- * the minimum and peak refresh rate settings, because the peak setting caps the rate the display
- * mode director may pick and a minimum alone leaves the choice to the frame pacing.
+ * is applied as the display's preferred mode, so the panel really switches to it, and as the peak
+ * refresh rate setting, which caps the rate the display mode director may pick. The minimum stays
+ * at its default: set equal to the peak it held SurfaceFlinger at that rate during a 30 or 60 fps
+ * video and made the browser render at it (#681).
  */
 object PcRefreshRates {
 
@@ -55,7 +56,8 @@ object PcRefreshRates {
     fun apply(context: Context, choice: Choice) {
         val displayManager = context.getSystemService(DisplayManager::class.java)
         displayManager.setUserPreferredDisplayMode(Display.DEFAULT_DISPLAY, choice.mode, true)
-        Settings.System.putFloat(context.contentResolver, Settings.System.MIN_REFRESH_RATE, choice.mode.refreshRate)
+        // Back to the default, also for a minimum an older version set to the peak (#681).
+        Settings.System.putFloat(context.contentResolver, Settings.System.MIN_REFRESH_RATE, 0f)
         Settings.System.putFloat(context.contentResolver, Settings.System.PEAK_REFRESH_RATE, choice.mode.refreshRate)
     }
 
