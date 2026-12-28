@@ -64,6 +64,8 @@
     <string name="pc_media_chip_centered_summary">空间充足时在顶部栏正中显示。仅适用于双栏布局。</string>
     <string name="pc_clock_before_status_title">时钟位于网络图标之前</string>
     <string name="pc_clock_before_status_summary">适用于单栏和经典布局，将时钟移至状态图标左侧。</string>
+    <string name="pc_status_power_icon_title">栏上显示电源图标</string>
+    <string name="pc_status_power_icon_summary">在状态图标旁显示电源符号。</string>
 
     <!-- System > Power: power button, lid, performance and battery charge limit -->
     <string name="pc_power_title">电源</string>
