@@ -54,6 +54,8 @@
     <string name="pc_taskbar_autohide_summary">Hide the taskbar until the pointer reaches the bottom edge of the screen. In the single bar and classic layouts, the whole bar hides.</string>
     <string name="pc_top_bar_autohide_title">Auto hide the top bar</string>
     <string name="pc_top_bar_autohide_summary">Hide the top bar until the pointer reaches the top edge of the screen.</string>
+    <string name="pc_autohide_maximized_title">Auto hide only for maximized windows</string>
+    <string name="pc_autohide_maximized_summary">A bar set to auto hide stays visible until a window fills the screen, and slides in and out.</string>
     <string name="pc_ui_blur_title">Transparency and blur</string>
     <string name="pc_ui_blur_summary">Translucent taskbar, top bar, panels and app library, with the background blurred</string>
     <string name="pc_ui_blur_summary_paused">Paused by Battery Saver or Reduce blur effects</string>
