@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="physical_batteries_title">物理电池</string>
+    <string name="physical_batteries_summary">已检测到 %1$d 块电池</string>
+    <string name="physical_batteries_summary_health">已检测到 %1$d 块电池 · 综合健康度：%2$s</string>
+    <string name="physical_battery_energy_now">剩余电量</string>
+    <string name="physical_battery_energy_full">最大容量</string>
+    <string name="physical_battery_energy_design">设计容量</string>
+    <string name="physical_battery_voltage">电压</string>
+    <string name="physical_battery_current">电流</string>
+    <string name="physical_battery_power">功率</string>
+    <string name="physical_battery_health">电池健康度</string>
+    <string name="physical_battery_status_charging">正在充电</string>
+    <string name="physical_battery_status_discharging">正在放电</string>
+    <string name="physical_battery_status_full">已充满</string>
+    <string name="physical_battery_status_not_charging">未充电</string>
+    <string name="physical_battery_status_unknown">未知</string>
+    <string name="physical_battery_unavailable">不可用</string>
+    <string name="physical_battery_total_energy_now">总剩余电量</string>
+    <string name="physical_battery_total_energy_full">总最大容量</string>
+    <string name="physical_battery_total_energy_design">总设计容量</string>
+    <string name="physical_battery_total_health">综合电池健康度</string>
+    <string name="physical_battery_total_charging_power">总净充电功率</string>
+    <string name="physical_battery_total_discharging_power">总净放电功率</string>
+    <string name="physical_battery_total_power">总净电池功率</string>
+    <string name="physical_battery_format_wh">%1$s Wh</string>
+    <string name="physical_battery_format_estimated_wh">约 %1$s Wh</string>
+    <string name="physical_battery_format_w">%1$s W</string>
+    <string name="physical_battery_format_v">%1$s V</string>
+    <string name="physical_battery_format_a">%1$s A</string>
+    <string name="physical_battery_summary_status_power">%1$s · %2$s</string>
+</resources>
