@@ -38,8 +38,11 @@
         android:persistent="false"
         settings:controller="com.android.settings.system.graphics.PcGpuNvkOlderPreferenceController" />
 
-    <!-- The third switch, persistent Zink on GeForce RTX 20 to 40 cards, goes here once its property
-         exists: one SwitchPreferenceCompat like the ones above, with a controller that subclasses
-         PcNouveauPropertyPreferenceController (PcGraphicsPreferenceControllers.kt). -->
+    <SwitchPreferenceCompat
+        android:key="pc_gpu_zink"
+        android:title="@string/pc_gpu_zink_title"
+        android:summary="@string/pc_gpu_zink_summary"
+        android:persistent="false"
+        settings:controller="com.android.settings.system.graphics.PcGpuZinkPreferenceController" />
 
 </PreferenceScreen>

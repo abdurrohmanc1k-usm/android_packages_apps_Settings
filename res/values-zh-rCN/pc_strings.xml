@@ -345,4 +345,6 @@
     <string name="pc_gpu_reclock_summary">让 GeForce GTX 600 和 700 显卡全速运行。耗电更多。</string>
     <string name="pc_gpu_nvk_older_title">旧款 NVIDIA 显卡上的 Vulkan</string>
     <string name="pc_gpu_nvk_older_summary">为 GeForce GTX 600 至 GTX 10 显卡开启 Vulkan。重启后生效。</string>
+    <string name="pc_gpu_zink_title">通过 Zink 运行 OpenGL</string>
+    <string name="pc_gpu_zink_summary">在 GeForce RTX 20 至 40 和 GTX 16 显卡上用 Vulkan 绘制 OpenGL。重启后生效。</string>
 </resources>

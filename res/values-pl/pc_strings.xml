@@ -302,4 +302,6 @@
     <string name="pc_gpu_reclock_summary">Karty GeForce GTX 600 i 700 działają z pełną szybkością. Zużywa więcej energii.</string>
     <string name="pc_gpu_nvk_older_title">Vulkan na starszych kartach NVIDIA</string>
     <string name="pc_gpu_nvk_older_summary">Włącza Vulkan na kartach od GeForce GTX 600 do GTX 10. Działa po ponownym uruchomieniu.</string>
+    <string name="pc_gpu_zink_title">OpenGL przez Zink</string>
+    <string name="pc_gpu_zink_summary">Rysuje OpenGL przez Vulkan na kartach GeForce RTX 20 do 40 i GTX 16. Działa po ponownym uruchomieniu.</string>
 </resources>

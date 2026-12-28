@@ -366,4 +366,6 @@
     <string name="pc_gpu_reclock_summary">Runs GeForce GTX 600 and 700 cards at full speed. Uses more power.</string>
     <string name="pc_gpu_nvk_older_title">Vulkan on older NVIDIA cards</string>
     <string name="pc_gpu_nvk_older_summary">Turns on Vulkan for GeForce GTX 600 to GTX 10 cards. Applies after a restart.</string>
+    <string name="pc_gpu_zink_title">OpenGL through Zink</string>
+    <string name="pc_gpu_zink_summary">Draws OpenGL with Vulkan on GeForce RTX 20 to 40 and GTX 16 cards. Applies after a restart.</string>
 </resources>
