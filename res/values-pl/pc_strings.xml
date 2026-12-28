@@ -5,6 +5,8 @@
     <string name="remote_desktop_summary">Zezwól innemu komputerowi na połączenie z tym komputerem</string>
     <string name="pc_taskbar_title">Pasek zadań</string>
     <string name="pc_taskbar_summary">Układ i obszar stanu</string>
+    <string name="pc_linux_title_bar_title">Pasek tytułu Androida w aplikacjach Linux</string>
+    <string name="pc_linux_title_bar_summary">Okna Linux otwierane od teraz dostają pasek tytułu Androida i przyciągają się przy przeciąganiu. Niektóre aplikacje pokazują też własny.</string>
     <string name="pc_bar_layout_category">Układ</string>
     <string name="pc_bar_layout_two_bars">Dwa paski</string>
     <string name="pc_bar_layout_single_bar">Jeden pasek</string>

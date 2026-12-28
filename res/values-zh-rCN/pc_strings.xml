@@ -8,6 +8,8 @@
     <!-- System > Taskbar: layout of the bar and what it shows -->
     <string name="pc_taskbar_title">任务栏</string>
     <string name="pc_taskbar_summary">布局和状态区域</string>
+    <string name="pc_linux_title_bar_title">Linux 应用使用 Android 标题栏</string>
+    <string name="pc_linux_title_bar_summary">此后打开的 Linux 窗口会使用 Android 标题栏，拖动标题栏即可贴靠。部分应用也会显示自己的标题栏。</string>
     <string name="pc_bar_layout_category">布局</string>
     <string name="pc_bar_layout_two_bars">双栏</string>
     <string name="pc_bar_layout_single_bar">单栏</string>
