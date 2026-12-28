@@ -219,6 +219,7 @@
     <!-- Display: scale (PcScaleSettings) and resolution (PcResolutionSettings) -->
     <string name="pc_scale_title">Scale</string>
     <string name="pc_scale_auto">Automatic</string>
+    <string name="pc_scale_custom">Custom (%1$d dpi)</string>
     <string name="pc_scale_percent">%s%%</string>
     <string name="pc_resolution_title">Resolution</string>
     <string name="pc_refresh_rate_title">Refresh rate</string>
