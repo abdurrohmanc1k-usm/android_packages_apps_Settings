@@ -150,6 +150,10 @@
     <string name="pc_touchpad_three_finger_swipe_desks">在应用中返回，在应用外切换桌面</string>
     <string name="pc_touchpad_three_finger_swipe_back">返回</string>
     <string name="pc_touchpad_three_finger_swipe_switch">切换桌面</string>
+    <!-- Settings > System > Touchpad: scroll speed, separate from the cursor speed (#534) -->
+    <string name="pc_touchpad_scroll_speed_title">滚动速度</string>
+    <string name="pc_touchpad_scroll_speed_make_faster_desc">加快滚动速度</string>
+    <string name="pc_touchpad_scroll_speed_make_slower_desc">减慢滚动速度</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">启动日志</string>
     <string name="pc_bootlog_summary">开机时显示系统日志。关闭时则显示 LineageOS 启动动画。</string>
@@ -164,6 +168,8 @@
     <string name="pc_tablet_mode_summary">关闭内置键盘和触控板，以便游戏显示触控按键。</string>
     <string name="pc_tablet_mode_auto_title">翻转时启用平板模式</string>
     <string name="pc_tablet_mode_auto_summary">在二合一设备上，将屏幕向后翻转时开启平板模式，展开时关闭。</string>
+    <string name="pc_tablet_mode_switch_ui_title">触控优先平板界面</string>
+    <string name="pc_tablet_mode_switch_ui_summary">开启平板模式时使用全屏应用和触控优先界面。</string>
 
     <!-- System: the built-in touchscreen, on or off (a damaged panel can touch by itself) -->
     <string name="pc_touchscreen_title">触摸屏</string>
