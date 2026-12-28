@@ -8,6 +8,8 @@
     <string name="pc_taskbar_summary">Layout e área de status</string>
     <string name="pc_linux_title_bar_title">Barra de título do Android nos apps Linux</string>
     <string name="pc_linux_title_bar_summary">As janelas Linux abertas a partir de agora recebem a barra de título do Android e encaixam ao arrastá-la. Alguns apps também mostram a própria.</string>
+    <string name="pc_immersive_corner_buttons_title">Botões da janela em tela cheia</string>
+    <string name="pc_immersive_corner_buttons_summary">Leve o ponteiro ao canto superior direito para mostrar minimizar, restaurar e fechar.</string>
     <string name="pc_bar_layout_category">Layout</string>
     <string name="pc_bar_layout_two_bars">Duas barras</string>
     <string name="pc_bar_layout_single_bar">Barra única</string>

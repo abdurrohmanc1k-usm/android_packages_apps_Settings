@@ -197,6 +197,13 @@
             android:fragment="com.android.settings.system.PcTaskbarFragment"/>
 
         <SwitchPreferenceCompat
+            android:key="pc_immersive_corner_buttons"
+            android:title="@string/pc_immersive_corner_buttons_title"
+            android:summary="@string/pc_immersive_corner_buttons_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcImmersiveCornerButtonsPreferenceController" />
+
+        <SwitchPreferenceCompat
             android:key="pc_linux_android_title_bar"
             android:title="@string/pc_linux_title_bar_title"
             android:summary="@string/pc_linux_title_bar_summary"

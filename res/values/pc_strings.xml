@@ -13,6 +13,9 @@
     <!-- System: Linux apps' windows (packages/apps/PcWayland) -->
     <string name="pc_linux_title_bar_title">Android title bar on Linux apps</string>
     <string name="pc_linux_title_bar_summary">Linux windows opened from now on get Android\'s title bar and snap when you drag it. Some apps also show their own.</string>
+    <!-- System: a window in full screen shows its header with the pointer in the top right corner (#531) -->
+    <string name="pc_immersive_corner_buttons_title">Window buttons in full screen</string>
+    <string name="pc_immersive_corner_buttons_summary">Move the pointer to the top right corner to show minimize, restore and close.</string>
     <string name="pc_bar_layout_category">Layout</string>
     <string name="pc_bar_layout_two_bars">Two bars</string>
     <string name="pc_bar_layout_single_bar">Single bar</string>

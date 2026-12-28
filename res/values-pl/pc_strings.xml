@@ -7,6 +7,8 @@
     <string name="pc_taskbar_summary">Układ i obszar stanu</string>
     <string name="pc_linux_title_bar_title">Pasek tytułu Androida w aplikacjach Linux</string>
     <string name="pc_linux_title_bar_summary">Okna Linux otwierane od teraz dostają pasek tytułu Androida i przyciągają się przy przeciąganiu. Niektóre aplikacje pokazują też własny.</string>
+    <string name="pc_immersive_corner_buttons_title">Przyciski okna na pełnym ekranie</string>
+    <string name="pc_immersive_corner_buttons_summary">Przesuń wskaźnik do prawego górnego rogu, aby pokazać minimalizację, przywracanie i zamykanie.</string>
     <string name="pc_bar_layout_category">Układ</string>
     <string name="pc_bar_layout_two_bars">Dwa paski</string>
     <string name="pc_bar_layout_single_bar">Jeden pasek</string>
