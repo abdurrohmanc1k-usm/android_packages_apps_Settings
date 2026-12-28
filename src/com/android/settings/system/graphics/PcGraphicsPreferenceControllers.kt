@@ -69,6 +69,6 @@ class PcGpuReclockPreferenceController(context: Context, preferenceKey: String) 
 class PcGpuNvkOlderPreferenceController(context: Context, preferenceKey: String) :
     PcNouveauPropertyPreferenceController(context, preferenceKey, "persist.sys.pc.gpu.nvk_older")
 
-// The third option, persistent Zink on GeForce RTX 20 to 40 cards, goes here as one more subclass
-// once its property exists in device/pc/pc_x86_64 (see the matching comment in
-// res/xml/pc_graphics_settings.xml).
+/** OpenGL through Zink on NVK (GeForce RTX 20 to 40, GTX 16), from the next start. */
+class PcGpuZinkPreferenceController(context: Context, preferenceKey: String) :
+    PcNouveauPropertyPreferenceController(context, preferenceKey, "persist.sys.pc.gpu.zink")

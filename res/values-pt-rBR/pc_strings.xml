@@ -326,4 +326,6 @@
     <string name="pc_gpu_reclock_summary">Faz as placas GeForce GTX 600 e 700 rodarem na velocidade máxima. Usa mais energia.</string>
     <string name="pc_gpu_nvk_older_title">Vulkan em placas NVIDIA antigas</string>
     <string name="pc_gpu_nvk_older_summary">Ativa o Vulkan nas placas GeForce GTX 600 a GTX 10. Vale após reiniciar.</string>
+    <string name="pc_gpu_zink_title">OpenGL pelo Zink</string>
+    <string name="pc_gpu_zink_summary">Desenha o OpenGL com Vulkan nas placas GeForce RTX 20 a 40 e GTX 16. Vale após reiniciar.</string>
 </resources>
