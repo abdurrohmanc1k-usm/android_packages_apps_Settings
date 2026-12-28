@@ -79,6 +79,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcTaskbarAutoHidePreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_taskbar_folders"
+            android:title="@string/pc_taskbar_folders_title"
+            android:summary="@string/pc_taskbar_folders_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcTaskbarFoldersPreferenceController" />
+
         <ListPreference
             android:key="pc_nav_buttons_side"
             android:title="@string/pc_nav_buttons_side_title"

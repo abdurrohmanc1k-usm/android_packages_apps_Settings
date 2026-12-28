@@ -42,6 +42,8 @@
     <string name="pc_heads_up_follow_bar_summary">Show new notifications above the bar, at the bottom of the screen.</string>
     <string name="pc_bar_hide_button_title">Hide button</string>
     <string name="pc_bar_hide_button_summary">Add a button next to Back, Home and Overview that hides the taskbar.</string>
+    <string name="pc_taskbar_folders_title">App folders on the taskbar</string>
+    <string name="pc_taskbar_folders_summary">Drop an app on another pinned app to make a folder.</string>
     <string name="pc_taskbar_autohide_title">Auto hide the taskbar</string>
     <string name="pc_taskbar_autohide_summary">Hide the taskbar until the pointer reaches the bottom edge of the screen. In the single bar and classic layouts, the whole bar hides.</string>
     <string name="pc_top_bar_autohide_title">Auto hide the top bar</string>

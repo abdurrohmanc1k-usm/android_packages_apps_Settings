@@ -34,6 +34,8 @@
     <string name="pc_heads_up_follow_bar_summary">Wyświetlaj nowe powiadomienia nad paskiem u dołu ekranu.</string>
     <string name="pc_bar_hide_button_title">Przycisk ukrywania</string>
     <string name="pc_bar_hide_button_summary">Dodaj przycisk ukrywania paska zadań obok przycisków Wstecz, Ekran główny i Przegląd.</string>
+    <string name="pc_taskbar_folders_title">Foldery aplikacji na pasku zadań</string>
+    <string name="pc_taskbar_folders_summary">Upuść aplikację na inną przypiętą aplikację, aby utworzyć folder.</string>
     <string name="pc_taskbar_autohide_title">Automatycznie ukrywaj pasek zadań</string>
     <string name="pc_taskbar_autohide_summary">Ukrywaj pasek zadań do chwili przesunięcia wskaźnika do dolnej krawędzi ekranu. W układzie pojedynczym i klasycznym ukrywany jest cały pasek.</string>
     <string name="pc_top_bar_autohide_title">Automatycznie ukrywaj górny pasek</string>
