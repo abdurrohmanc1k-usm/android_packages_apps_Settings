@@ -323,11 +323,14 @@
     <string name="pc_touchpad_four_finger_desks_summary">Para os lados, vai para a área de trabalho vizinha. Desligado, usa a troca rápida.</string>
 
     <string name="pc_graphics_title">Gráficos</string>
-    <string name="pc_graphics_summary">Opções da NVIDIA</string>
+    <string name="pc_graphics_summary">Opções da placa de vídeo</string>
+    <string name="pc_graphics_summary_intel">Opções da Intel</string>
     <string name="pc_gpu_reclock_title">Reclocking da NVIDIA</string>
     <string name="pc_gpu_reclock_summary">Faz as placas GeForce GTX 600 e 700 rodarem na velocidade máxima. Usa mais energia.</string>
     <string name="pc_gpu_nvk_older_title">Vulkan em placas NVIDIA antigas</string>
     <string name="pc_gpu_nvk_older_summary">Ativa o Vulkan nas placas GeForce GTX 600 a GTX 10. Vale após reiniciar.</string>
     <string name="pc_gpu_zink_title">OpenGL pelo Zink</string>
     <string name="pc_gpu_zink_summary">Desenha o OpenGL com Vulkan nas placas GeForce RTX 20 a 40 e GTX 16. Vale após reiniciar.</string>
+    <string name="pc_gpu_hasvk_gen7_title">Vulkan na Intel HD 2500 a 5000</string>
+    <string name="pc_gpu_hasvk_gen7_summary">Ativa o Vulkan nos gráficos Intel HD 2500 a 5000. Alguns jogos podem fechar com ele ligado. Vale após reiniciar.</string>
 </resources>

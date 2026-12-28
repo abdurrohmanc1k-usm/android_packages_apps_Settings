@@ -16,6 +16,7 @@
 
 package com.android.settings.system.graphics
 
+import android.os.SystemProperties
 import android.system.Os
 import com.android.settings.core.BasePreferenceController
 import java.io.File
@@ -35,10 +36,21 @@ internal object PcNouveau {
 
     fun isPresent(): Boolean = (0 until MAX_CARDS).any { driverOf(it) == DRIVER }
 
-    fun availability(): Int =
-        if (isPresent()) BasePreferenceController.AVAILABLE
-        else BasePreferenceController.UNSUPPORTED_ON_DEVICE
 
     private fun driverOf(card: Int): String? =
         runCatching { File(Os.readlink("$DRM/card$card/device/driver")).name }.getOrNull()
+}
+
+/** What decides which Graphics options show: nouveau, or the Intel Gen7 Vulkan driver offered (#664). */
+internal object PcGpuOptions {
+    private const val VULKAN_OPT_IN = "vendor.pc.gpu.vulkan_opt_in"
+    private const val HASVK_GEN7 = "hasvk_gen7"
+
+    fun isHasvkGen7Offered(): Boolean = SystemProperties.get(VULKAN_OPT_IN) == HASVK_GEN7
+
+    fun hasAny(): Boolean = PcNouveau.isPresent() || isHasvkGen7Offered()
+
+    fun availability(isShown: Boolean): Int =
+        if (isShown) BasePreferenceController.AVAILABLE
+        else BasePreferenceController.UNSUPPORTED_ON_DEVICE
 }
