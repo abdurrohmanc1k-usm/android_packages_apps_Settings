@@ -10,6 +10,9 @@
     <!-- System > Taskbar: layout of the bar and what it shows -->
     <string name="pc_taskbar_title">Taskbar</string>
     <string name="pc_taskbar_summary">Layout and status area</string>
+    <!-- System: Linux apps' windows (packages/apps/PcWayland) -->
+    <string name="pc_linux_title_bar_title">Android title bar on Linux apps</string>
+    <string name="pc_linux_title_bar_summary">Linux windows opened from now on get Android\'s title bar and snap when you drag it. Some apps also show their own.</string>
     <string name="pc_bar_layout_category">Layout</string>
     <string name="pc_bar_layout_two_bars">Two bars</string>
     <string name="pc_bar_layout_single_bar">Single bar</string>

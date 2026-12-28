@@ -196,6 +196,13 @@
             android:icon="@drawable/ic_settings_taskbar"
             android:fragment="com.android.settings.system.PcTaskbarFragment"/>
 
+        <SwitchPreferenceCompat
+            android:key="pc_linux_android_title_bar"
+            android:title="@string/pc_linux_title_bar_title"
+            android:summary="@string/pc_linux_title_bar_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcLinuxTitleBarPreferenceController" />
+
         <Preference
             android:key="pc_login_screen_settings"
             android:title="@string/pc_login_screen_title"
