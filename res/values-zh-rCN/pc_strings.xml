@@ -337,4 +337,11 @@
     <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
     <string name="pc_touchpad_four_finger_desks_title">四指滑动切换桌面</string>
     <string name="pc_touchpad_four_finger_desks_summary">左右滑动切换到相邻桌面。关闭时使用快速切换。</string>
+
+    <string name="pc_graphics_title">图形</string>
+    <string name="pc_graphics_summary">NVIDIA 选项</string>
+    <string name="pc_gpu_reclock_title">NVIDIA 频率调节</string>
+    <string name="pc_gpu_reclock_summary">让 GeForce GTX 600 和 700 显卡全速运行。耗电更多。</string>
+    <string name="pc_gpu_nvk_older_title">旧款 NVIDIA 显卡上的 Vulkan</string>
+    <string name="pc_gpu_nvk_older_summary">为 GeForce GTX 600 至 GTX 10 显卡开启 Vulkan。重启后生效。</string>
 </resources>

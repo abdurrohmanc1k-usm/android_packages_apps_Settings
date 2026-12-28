@@ -190,6 +190,14 @@
             android:fragment="com.android.settings.system.power.PowerSettingsFragment"/>
 
         <Preference
+            android:key="pc_graphics_settings"
+            android:title="@string/pc_graphics_title"
+            android:summary="@string/pc_graphics_summary"
+            android:icon="@drawable/ic_settings_graphics"
+            android:fragment="com.android.settings.system.graphics.PcGraphicsFragment"
+            settings:controller="com.android.settings.system.graphics.PcGraphicsEntryPreferenceController"/>
+
+        <Preference
             android:key="pc_taskbar_settings"
             android:title="@string/pc_taskbar_title"
             android:summary="@string/pc_taskbar_summary"
