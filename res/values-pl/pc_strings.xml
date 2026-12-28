@@ -61,6 +61,8 @@
     <string name="pc_media_chip_centered_summary">Wyświetlaj go na środku górnego paska, gdy jest wystarczająco dużo miejsca. Tylko w układzie dwóch pasków.</string>
     <string name="pc_clock_before_status_title">Zegar przed ikoną sieci</string>
     <string name="pc_clock_before_status_summary">W układzie pojedynczym i klasycznym zegar jest po lewej stronie ikon stanu.</string>
+    <string name="pc_status_power_icon_title">Ikona zasilania na pasku</string>
+    <string name="pc_status_power_icon_summary">Wyświetlaj symbol zasilania obok ikon stanu.</string>
     <string name="pc_power_title">Zasilanie</string>
     <string name="pc_power_summary">Przycisk zasilania i wydajność</string>
     <string name="pc_power_sleep">Uśpij</string>

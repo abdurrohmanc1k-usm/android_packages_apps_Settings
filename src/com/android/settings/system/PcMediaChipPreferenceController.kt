@@ -93,3 +93,27 @@ class PcClockBeforeStatusPreferenceController(context: Context, preferenceKey: S
         private const val SETTING = "pc_clock_before_status"
     }
 }
+
+/**
+ * The power symbol among the status icons of the bar (#648). SystemUI's PcBarSettings.POWER_ICON
+ * keeps the same name and follows it live. On when unset, as it was before the option.
+ */
+class PcPowerIconPreferenceController(context: Context, preferenceKey: String) :
+    TogglePreferenceController(context, preferenceKey) {
+
+    override fun getAvailabilityStatus(): Int = AVAILABLE
+
+    override fun isChecked(): Boolean =
+        Settings.Secure.getInt(mContext.contentResolver, SETTING, 1) != 0
+
+    override fun setChecked(isChecked: Boolean): Boolean =
+        Settings.Secure.putInt(mContext.contentResolver, SETTING, if (isChecked) 1 else 0)
+
+    override fun isSliceable(): Boolean = false
+
+    override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_system
+
+    companion object {
+        private const val SETTING = "pc_status_power_icon"
+    }
+}

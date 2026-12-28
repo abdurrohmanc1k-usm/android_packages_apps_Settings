@@ -179,6 +179,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcClockBeforeStatusPreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_status_power_icon"
+            android:title="@string/pc_status_power_icon_title"
+            android:summary="@string/pc_status_power_icon_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcPowerIconPreferenceController" />
+
         <Preference
             android:key="pc_bar_status_bar"
             settings:controller="com.android.settings.system.PcStatusBarLinkPreferenceController"
