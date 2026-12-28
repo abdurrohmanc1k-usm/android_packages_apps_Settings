@@ -357,4 +357,12 @@
     <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
     <string name="pc_touchpad_four_finger_desks_title">Four-finger swipe switches desks</string>
     <string name="pc_touchpad_four_finger_desks_summary">Left or right switches to the next desk. Off keeps Quick Switch.</string>
+
+    <!-- Settings > System > Graphics: NVIDIA options, only when nouveau drives a GPU -->
+    <string name="pc_graphics_title">Graphics</string>
+    <string name="pc_graphics_summary">NVIDIA options</string>
+    <string name="pc_gpu_reclock_title">NVIDIA reclocking</string>
+    <string name="pc_gpu_reclock_summary">Runs GeForce GTX 600 and 700 cards at full speed. Uses more power.</string>
+    <string name="pc_gpu_nvk_older_title">Vulkan on older NVIDIA cards</string>
+    <string name="pc_gpu_nvk_older_summary">Turns on Vulkan for GeForce GTX 600 to GTX 10 cards. Applies after a restart.</string>
 </resources>

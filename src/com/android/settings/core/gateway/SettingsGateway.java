@@ -210,6 +210,7 @@ import com.android.settings.system.ResetDashboardFragment;
 import com.android.settings.system.ShadePanelsFragment;
 import com.android.settings.system.SystemDashboardFragment;
 import com.android.settings.system.PcTaskbarFragment;
+import com.android.settings.system.graphics.PcGraphicsFragment;
 import com.android.settings.system.power.PowerSettingsFragment;
 import com.android.settings.system.mobile.MobileModeFragment;
 import com.android.settings.system.root.RootAccessFragment;
@@ -318,6 +319,7 @@ public class SettingsGateway {
             ShadePanelsFragment.class.getName(),
             PowerSettingsFragment.class.getName(),
             PcTaskbarFragment.class.getName(),
+            PcGraphicsFragment.class.getName(),
             RootAccessFragment.class.getName(),
             MobileModeFragment.class.getName(),
             PcAdBlockFragment.class.getName(),

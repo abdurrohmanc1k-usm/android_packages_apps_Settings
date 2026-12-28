@@ -318,4 +318,11 @@
     <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
     <string name="pc_touchpad_four_finger_desks_title">Deslizar com quatro dedos alterna áreas de trabalho</string>
     <string name="pc_touchpad_four_finger_desks_summary">Para os lados, vai para a área de trabalho vizinha. Desligado, usa a troca rápida.</string>
+
+    <string name="pc_graphics_title">Gráficos</string>
+    <string name="pc_graphics_summary">Opções da NVIDIA</string>
+    <string name="pc_gpu_reclock_title">Reclocking da NVIDIA</string>
+    <string name="pc_gpu_reclock_summary">Faz as placas GeForce GTX 600 e 700 rodarem na velocidade máxima. Usa mais energia.</string>
+    <string name="pc_gpu_nvk_older_title">Vulkan em placas NVIDIA antigas</string>
+    <string name="pc_gpu_nvk_older_summary">Ativa o Vulkan nas placas GeForce GTX 600 a GTX 10. Vale após reiniciar.</string>
 </resources>

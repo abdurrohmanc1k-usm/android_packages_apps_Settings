@@ -294,4 +294,11 @@
     <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
     <string name="pc_touchpad_four_finger_desks_title">Przesunięcie czterema palcami przełącza pulpity</string>
     <string name="pc_touchpad_four_finger_desks_summary">W lewo lub w prawo przechodzi do sąsiedniego pulpitu. Wyłączone zostawia szybkie przełączanie.</string>
+
+    <string name="pc_graphics_title">Grafika</string>
+    <string name="pc_graphics_summary">Opcje NVIDIA</string>
+    <string name="pc_gpu_reclock_title">Zmiana taktowania NVIDIA</string>
+    <string name="pc_gpu_reclock_summary">Karty GeForce GTX 600 i 700 działają z pełną szybkością. Zużywa więcej energii.</string>
+    <string name="pc_gpu_nvk_older_title">Vulkan na starszych kartach NVIDIA</string>
+    <string name="pc_gpu_nvk_older_summary">Włącza Vulkan na kartach od GeForce GTX 600 do GTX 10. Działa po ponownym uruchomieniu.</string>
 </resources>
