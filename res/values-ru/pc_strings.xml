@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- System: remote access to this PC (packages/apps/PcRemote) -->
+    <string name="remote_desktop_title">Удалённый рабочий стол</string>
+    <string name="remote_desktop_summary">Разрешить другому компьютеру подключаться к этому</string>
+    <string name="remote_desktop_package" translatable="false">org.lineageos.pcremote</string>
+    <string name="remote_desktop_action" translatable="false">org.lineageos.pcremote.action.REMOTE_DESKTOP_SETTINGS</string>
+
+    <!-- System > Taskbar: layout of the bar and what it shows -->
+    <string name="pc_taskbar_title">Панель задач</string>
+    <string name="pc_taskbar_summary">Расположение и область состояния</string>
+    <string name="pc_bar_layout_category">Расположение</string>
+    <string name="pc_bar_layout_two_bars">Две панели</string>
+    <string name="pc_bar_layout_single_bar">Одна панель</string>
+    <string name="pc_bar_layout_classic">Классическая</string>
+    <string name="pc_bar_dock_title">Режим дока</string>
+    <string name="pc_bar_dock_summary">Центрировать панель и подгонять её под значки. Не используется в классическом расположении.</string>
+    <string name="pc_bar_floating_title">Плавающая панель</string>
+    <string name="pc_bar_floating_summary">Держать «Одну панель» и док над краем экрана. Если выключено, они прилегают к краю.</string>
+    <string name="pc_bar_attach_title">Прикреплять к краю, когда окно развёрнуто</string>
+    <string name="pc_bar_attach_summary">Плавающая панель прилегает к краю, пока окно в фокусе развёрнуто на весь экран.</string>
+    <!-- Picks the display that the taskbar size, pinned apps and auto hide apply to. -->
+    <string name="pc_taskbar_display_title">Параметры для дисплея</string>
+    <string name="pc_taskbar_size_title">Размер панели задач</string>
+    <!-- The ids keep the stored levels: normal is 0 (1x), large is 1 (1.25x), larger is 2 (1.5x). -->
+    <string name="pc_taskbar_size_normal">Маленький</string>
+    <string name="pc_taskbar_size_large">Средний</string>
+    <string name="pc_taskbar_size_larger">Большой</string>
+    <!-- How many pinned apps the taskbar shows; the rest go into a folder on it. -->
+    <string name="pc_taskbar_pinned_limit_title">Закреплённые приложения на панели задач</string>
+    <string name="pc_taskbar_pinned_limit_10">До 10</string>
+    <string name="pc_taskbar_pinned_limit_15">До 15</string>
+    <string name="pc_taskbar_pinned_limit_20">До 20</string>
+    <string name="pc_taskbar_pinned_limit_auto">Автоматически, сколько поместится</string>
+    <string name="pc_nav_buttons_side_title">Кнопки навигации</string>
+    <string name="pc_nav_buttons_right">Справа</string>
+    <string name="pc_nav_buttons_left">Слева</string>
+    <string name="pc_separate_shade_title">Отдельные панели</string>
+    <string name="pc_separate_shade_summary">Открывать уведомления и быстрые настройки в отдельных панелях, каждую своей кнопкой. Для расположений «Одна панель» и «Классическая».</string>
+    <string name="pc_heads_up_follow_bar_title">Уведомления следуют за панелью задач</string>
+    <string name="pc_heads_up_follow_bar_summary">Показывать новые уведомления над панелью, внизу экрана.</string>
+    <string name="pc_bar_hide_button_title">Кнопка скрытия</string>
+    <string name="pc_bar_hide_button_summary">Добавить рядом с «Назад», «Домой» и «Обзор» кнопку, которая скрывает панель задач.</string>
+    <string name="pc_taskbar_autohide_title">Автоскрытие панели задач</string>
+    <string name="pc_taskbar_autohide_summary">Скрывать панель задач, пока указатель не достигнет нижнего края экрана. В расположениях «Одна панель» и «Классическая» скрывается вся панель.</string>
+    <string name="pc_top_bar_autohide_title">Автоскрытие верхней панели</string>
+    <string name="pc_top_bar_autohide_summary">Скрывать верхнюю панель, пока указатель не достигнет верхнего края экрана.</string>
+    <string name="pc_ui_blur_title">Прозрачность и размытие</string>
+    <string name="pc_ui_blur_summary">Полупрозрачные панель задач, верхняя панель, панели и библиотека приложений с размытым фоном</string>
+    <string name="pc_ui_blur_summary_paused">Приостановлено режимом экономии заряда или параметром «Уменьшить эффекты размытия»</string>
+    <string name="pc_top_bar_opacity_title">Непрозрачность верхней панели</string>
+    <string name="pc_top_bar_opacity_summary" formatted="false">От прозрачной, без размытия, при 0% до сплошной при 100%. Относится к верхней панели расположения «Две панели».</string>
+    <string name="pc_top_bar_opacity_more_desc">Менее прозрачная</string>
+    <string name="pc_top_bar_opacity_less_desc">Более прозрачная</string>
+    <string name="pc_bar_opaque_title">Непрозрачные, когда окно развёрнуто</string>
+    <string name="pc_bar_opaque_summary">Панели становятся сплошными, пока окно в фокусе развёрнуто на весь экран.</string>
+    <string name="pc_bar_layout_note">При смене расположения интерфейс перезапускается.</string>
+    <string name="pc_bar_status_category">Область состояния</string>
+    <string name="pc_bar_status_bar_title">Часы, батарея и сеть</string>
+    <string name="pc_bar_status_bar_summary">Открыть параметры строки состояния</string>
+    <string name="pc_bar_status_bar_action" translatable="false">org.lineageos.lineageparts.STATUS_BAR_SETTINGS</string>
+    <string name="pc_media_chip_title">Медиаплеер на панели</string>
+    <string name="pc_media_chip_summary">Показывать на панели, что воспроизводится, и кнопки управления.</string>
+    <string name="pc_media_chip_centered_title">Центрировать медиаплеер</string>
+    <string name="pc_media_chip_centered_summary">Показывать его посередине верхней панели, если хватает места. Только для расположения «Две панели».</string>
+    <string name="pc_clock_before_status_title">Часы перед значком сети</string>
+    <string name="pc_clock_before_status_summary">Для расположений «Одна панель» и «Классическая». Часы перемещаются левее значков состояния.</string>
+
+    <!-- System > Power: power button, lid, performance and battery charge limit -->
+    <string name="pc_power_title">Питание</string>
+    <string name="pc_power_summary">Кнопка питания и производительность</string>
+    <string name="pc_power_sleep">Спящий режим</string>
+    <string name="pc_power_do_nothing">Ничего не делать</string>
+    <string name="pc_power_profile_title">Производительность</string>
+    <string name="pc_power_profile_balanced">Сбалансированный</string>
+    <string name="pc_power_profile_saving">Экономия заряда</string>
+    <string name="pc_power_profile_performance">Производительность</string>
+    <string name="pc_power_profile_tile_label">Режим питания</string>
+    <string name="pc_power_button_title">Кнопка питания</string>
+    <string name="pc_power_button_menu">Показывать параметры питания</string>
+    <string name="pc_power_button_shut_down">Выключить</string>
+    <string name="pc_power_lid_title">При закрытии крышки</string>
+    <string name="pc_power_lid_lock">Заблокировать экран</string>
+    <string name="pc_power_charge_limit_title">Защита батареи</string>
+    <!-- %1$s: the charge limit, as a percentage (80%) -->
+    <string name="pc_power_charge_limit_summary">Остановить зарядку на уровне <xliff:g id="percentage" example="80%">%1$s</xliff:g></string>
+    <!-- Settings > System > Power: processor and cooling (Power HAL) -->
+    <string name="pc_power_cpu_category">Процессор</string>
+    <string name="pc_power_cooling_category">Охлаждение</string>
+    <string name="pc_power_turbo_title">Turbo</string>
+    <string name="pc_power_turbo_summary">Ускоряет работу процессора под нагрузкой. Отключите, чтобы ПК был прохладнее и тише.</string>
+    <string name="pc_power_cstates_title">Состояния простоя</string>
+    <string name="pc_power_cstates_all">Самые глубокие (максимальная экономия энергии)</string>
+    <string name="pc_power_cstates_light">Лёгкие</string>
+    <string name="pc_power_cstates_shallow">Неглубокие (самый быстрый отклик)</string>
+    <string name="pc_power_pl1_ac_title">Постоянная мощность от сети</string>
+    <string name="pc_power_pl1_battery_title">Постоянная мощность от батареи</string>
+    <string name="pc_power_pl2_ac_title">Пиковая мощность от сети</string>
+    <string name="pc_power_pl2_battery_title">Пиковая мощность от батареи</string>
+    <string name="pc_power_limit_firmware">По умолчанию</string>
+    <string name="pc_power_limit_firmware_watts">По умолчанию (<xliff:g id="watts" example="45">%1$d</xliff:g> Вт)</string>
+    <string name="pc_power_limit_watts"><xliff:g id="watts" example="45">%1$d</xliff:g> Вт</string>
+    <string name="pc_power_fan_title">Вентиляторы</string>
+    <string name="pc_power_fan_auto">Автоматически</string>
+    <string name="pc_power_fan_quiet">Тихий</string>
+    <string name="pc_power_fan_balanced">Сбалансированный</string>
+    <string name="pc_power_fan_performance">Производительный</string>
+    <string name="pc_power_fan_custom">Пользовательский</string>
+    <string name="pc_power_fan_status_title">Вентилятор сейчас</string>
+    <string name="pc_power_fan_status_firmware">Определяется ПК</string>
+    <!-- %1$d: CPU temperature in degrees Celsius, %2$d: fan speed in percent -->
+    <string name="pc_power_fan_status"><xliff:g id="celsius" example="62">%1$d</xliff:g> °C, вентилятор: <xliff:g id="percent" example="40">%2$d</xliff:g>%%</string>
+    <!-- %1$d: CPU temperature in degrees Celsius, %2$d: fan speed in percent, %3$d: fan speed in RPM -->
+    <string name="pc_power_fan_status_rpm"><xliff:g id="celsius" example="62">%1$d</xliff:g> °C, вентилятор: <xliff:g id="percent" example="40">%2$d</xliff:g>%% (<xliff:g id="rpm" example="3100">%3$d</xliff:g> об/мин)</string>
+    <string name="pc_power_fan_curve_title">Пользовательская кривая</string>
+    <!-- One point of the fan curve: %1$d degrees Celsius, %2$d percent -->
+    <string name="pc_power_fan_point"><xliff:g id="celsius" example="60">%1$d</xliff:g> °C: <xliff:g id="percent" example="30">%2$d</xliff:g>%%</string>
+    <string name="pc_power_fan_curve_message">Скорость вентилятора для каждой температуры. Неиспользуемые строки оставьте пустыми. При перегреве ПК вентиляторы никогда не опускаются ниже безопасной скорости.</string>
+    <string name="pc_power_fan_curve_celsius">°C</string>
+    <string name="pc_power_fan_curve_percent" formatted="false">Скорость, %</string>
+    <string name="pc_power_save">Сохранить</string>
+    <string name="pc_power_fan_curve_reset">Сбросить</string>
+    <string name="pc_power_fan_curve_error_incomplete">Заполните оба значения каждой точки.</string>
+    <string name="pc_power_fan_curve_error_range" formatted="false">Используйте от 20 до 110 °C и от 0 до 100%.</string>
+    <string name="pc_power_fan_curve_error_count">Добавьте не менее 2 точек.</string>
+    <string name="pc_power_fan_curve_error_repeated">Используйте для каждой точки разную температуру.</string>
+    <string name="pc_power_fan_curve_error_falling">Скорость не может снижаться при росте температуры.</string>
+    <!-- Settings > System > Power: compressed memory (#326, persist.sys.pc.zram) -->
+    <string name="pc_power_memory_category">Память</string>
+    <string name="pc_zram_title">Сжатая память (zram)</string>
+    <string name="pc_zram_off">Выкл.</string>
+    <string name="pc_zram_auto">Автоматически</string>
+    <string name="pc_zram_25" formatted="false">25% памяти</string>
+    <string name="pc_zram_50" formatted="false">50% памяти</string>
+    <string name="pc_zram_custom">Свой размер</string>
+    <!-- %1$d: percent of the RAM, %2$s: the same size in GB ("4.8 GB") -->
+    <string name="pc_zram_percent"><xliff:g id="percent" example="60">%1$d</xliff:g>%% памяти (<xliff:g id="size" example="4.8 GB">%2$s</xliff:g>)</string>
+    <!-- %1$s: the chosen size, as in "25% of the memory" -->
+    <string name="pc_zram_restart"><xliff:g id="choice" example="25% памяти">%1$s</xliff:g>. Перезагрузите, чтобы применить.</string>
+    <!-- Settings > System > Keyboard -->
+    <string name="pc_show_ime_title">Показывать экранную клавиатуру</string>
+    <string name="pc_show_ime_summary">Открывать её в текстовых полях, даже если подключена физическая клавиатура</string>
+    <!-- Settings > System > Touchpad: what three fingers moving left or right do (#351) -->
+    <string name="pc_touchpad_three_finger_swipe_title">Свайп тремя пальцами влево или вправо</string>
+    <!-- Settings > System > Touchpad: scroll speed, separate from the cursor speed (#534) -->
+    <string name="pc_touchpad_scroll_speed_title">Скорость прокрутки</string>
+    <string name="pc_touchpad_scroll_speed_make_faster_desc">Ускорить прокрутку</string>
+    <string name="pc_touchpad_scroll_speed_make_slower_desc">Замедлить прокрутку</string>
+    <string name="pc_touchpad_three_finger_swipe_desks">Назад внутри приложений, переключение рабочих столов вне их</string>
+    <string name="pc_touchpad_three_finger_swipe_back">Назад</string>
+    <string name="pc_touchpad_three_finger_swipe_switch">Переключать рабочие столы</string>
+    <!-- Settings > System -->
+    <string name="pc_bootlog_title">Журнал загрузки</string>
+    <string name="pc_bootlog_summary">Показывать системный журнал при запуске компьютера. Если выключено, показывается анимация LineageOS.</string>
+    <string name="pc_allow_old_apps_title">Установка старых приложений</string>
+    <string name="pc_allow_old_apps_summary">Позволяет устанавливать и запускать приложения, созданные для старых версий Android. Они могут быть менее безопасны.</string>
+    <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->
+    <string name="network_manager_title">Диспетчер сети</string>
+    <string name="network_manager_summary">Блокировать приложения и ограничивать их скорость</string>
+    <string name="network_manager_package" translatable="false">org.lineageos.pcnetwork</string>
+    <string name="network_manager_action" translatable="false">org.lineageos.pcnetwork.action.NETWORK_MANAGER</string>
+    <string name="network_manager_app_action" translatable="false">org.lineageos.pcnetwork.action.APP_RULES</string>
+
+    <!-- System: tablet mode of a PC with a touchscreen, the built-in keyboard and touchpad turn off -->
+    <string name="pc_tablet_mode_title">Режим планшета</string>
+    <string name="pc_tablet_mode_summary">Отключить встроенную клавиатуру и тачпад, чтобы игры показывали сенсорное управление.</string>
+    <string name="pc_tablet_mode_auto_title">Режим планшета при складывании</string>
+    <string name="pc_tablet_mode_auto_summary">На 2-в-1 включать режим планшета, когда вы складываете экран назад, и выключать, когда раскладываете.</string>
+
+    <string name="pc_tablet_mode_switch_ui_title">Интерфейс планшета для касаний</string>
+    <string name="pc_tablet_mode_switch_ui_summary">Использовать полноэкранные приложения и интерфейс, рассчитанный на касания, когда включён режим планшета.</string>
+
+    <!-- System: the built-in touchscreen, on or off (a damaged panel can touch by itself) -->
+    <string name="pc_touchscreen_title">Сенсорный экран</string>
+    <string name="pc_touchscreen_summary">Использовать встроенный сенсорный экран. Отключите, если экран реагирует на касания, которых вы не делали.</string>
+
+    <!-- System: the built-in touchpad turns off while an external mouse is connected -->
+    <string name="pc_touchpad_off_with_mouse_title">Отключать тачпад, пока подключена мышь</string>
+    <string name="pc_touchpad_off_with_mouse_summary">Тачпад снова включится, когда вы отключите мышь.</string>
+
+    <!-- System: look of the mouse pointer -->
+    <string name="pc_pointer_style_title">Стиль указателя</string>
+    <string name="pc_pointer_style_default">По умолчанию</string>
+    <string name="pc_pointer_style_default_white">По умолчанию, белый</string>
+    <string name="pc_pointer_style_tailed">С хвостиком</string>
+    <string name="pc_pointer_style_tailed_white">С хвостиком, белый</string>
+
+    <!-- Connected devices: the phone link (packages/apps/CapivaConnect) -->
+    <string name="capiva_connect_title" translatable="false">CapivaConnect</string>
+    <string name="capiva_connect_package" translatable="false">org.lineageos.capivaconnect</string>
+    <string name="capiva_connect_action" translatable="false">org.lineageos.capivaconnect.action.SETTINGS</string>
+
+    <!-- Display: the font of the system UI and the apps (PcFontSettings) -->
+    <string name="pc_font_title">Шрифт</string>
+    <string name="pc_font_default">По умолчанию</string>
+    <string name="pc_font_add">Добавить шрифт</string>
+    <string name="pc_font_add_summary">Файл TTF или OTF</string>
+    <string name="pc_font_footer">Открытые приложения изменятся после повторного открытия.</string>
+    <string name="pc_font_error_file">Этот файл не является шрифтом. Выберите файл TTF или OTF.</string>
+    <string name="pc_font_error_disk">Этот диск не принимает новые шрифты. Выберите шрифт из списка.</string>
+    <string name="pc_font_error_older">Более новая версия этого шрифта уже установлена.</string>
+    <string name="pc_font_error">Не удалось изменить шрифт. Повторите попытку.</string>
+    <!-- Settings > System > Date & time: hardware clock in local time (persist.sys.pc.rtc_local, #252) -->
+    <string name="pc_rtc_local_title">Аппаратные часы по местному времени</string>
+    <string name="pc_rtc_local_summary">Для двойной загрузки с Windows. Включите, если после работы в Windows часы показывают неверное время.</string>
+    <!-- Hotspot password dialog: shown while the text is too short or too long, the OK button stays off (#268) -->
+    <string name="pc_hotspot_password_invalid">Используйте от 8 до 63 символов.</string>
+    <!-- Display: scale (PcScaleSettings) and resolution (PcResolutionSettings) -->
+    <string name="pc_scale_title">Масштаб</string>
+    <string name="pc_scale_auto">Автоматически</string>
+    <string name="pc_scale_percent">%s%%</string>
+    <string name="pc_resolution_title">Разрешение</string>
+    <string name="pc_refresh_rate_title">Частота обновления</string>
+    <string name="pc_external_only_title">Использовать только внешний дисплей</string>
+    <string name="pc_external_only_summary">Отключает встроенный экран. Чтобы применить, перезагрузите ПК с подключённым монитором.</string>
+    <string name="pc_vrr_title">Переменная частота обновления</string>
+    <string name="pc_vrr_summary">Экран обновляется, когда готов новый кадр, что делает игры плавнее.</string>
+    <!-- Display: screen timeout on battery and when plugged in, on PCs with a battery (#511) -->
+    <string name="pc_screen_timeout_battery_title">Тайм-аут экрана при работе от батареи</string>
+    <string name="pc_screen_timeout_charger_title">Тайм-аут экрана при подключении к сети</string>
+    <!-- Sound: bit-perfect output to a USB DAC (persist.sys.pc.audio.usb_bitperfect, #317) -->
+    <string name="pc_usb_bit_perfect_title">Bit-perfect USB-аудио</string>
+    <string name="pc_usb_bit_perfect_summary">Отправляет музыку на USB ЦАП без изменений, с частотой каждого трека. Применяется со следующего трека.</string>
+
+    <string name="pc_login_screen_title">Экран входа</string>
+    <string name="pc_login_screen_summary">Гость, новые пользователи и пользователь по умолчанию</string>
+    <string name="pc_login_buttons_category">Кнопки</string>
+    <string name="pc_login_hide_guest_title">Скрыть «Войти как гость»</string>
+    <string name="pc_login_hide_add_user_title">Скрыть «Добавить пользователя»</string>
+    <string name="pc_login_start_category">Запуск</string>
+    <string name="pc_login_default_user_title">Пользователь по умолчанию</string>
+    <string name="pc_login_default_user_none">Нет</string>
+    <string name="pc_login_unnamed_user">Пользователь</string>
+    <string name="pc_login_straight_title">Сразу переходить к пользователю</string>
+    <string name="pc_login_straight_summary">Открывает вход для пользователя по умолчанию. Кнопка «Другие пользователи» показывает всех.</string>
+    <!-- Wi-Fi preferences: Wi-Fi power saving (Settings.Global pc_wifi_power_save, #325) -->
+    <string name="pc_wifi_power_save_title">Энергосбережение Wi-Fi</string>
+    <string name="pc_wifi_power_save_summary">Экономит заряд батареи. Отключите, если игры, трансляции или звонки по Wi-Fi тормозят.</string>
+    <!-- Settings > Keyboard > Physical keyboard > Keyboard shortcuts on a PC (#376) -->
+    <string name="pc_shortcuts_entry_summary">Изменение, добавление или отключение системных сочетаний клавиш</string>
+    <string name="pc_shortcuts_view_all">Показать список сочетаний клавиш</string>
+    <string name="pc_shortcuts_reset_all">Сбросить все сочетания клавиш</string>
+    <string name="pc_shortcuts_reset_all_message">Вернуть все сочетания клавиш к значениям по умолчанию?</string>
+    <string name="pc_shortcuts_reset">Сбросить</string>
+    <string name="pc_shortcuts_off">Выкл.</string>
+    <string name="pc_shortcuts_fixed">%1$s. Нельзя изменить</string>
+    <string name="pc_shortcuts_change">Изменить сочетание</string>
+    <string name="pc_shortcuts_add">Добавить ещё одно сочетание</string>
+    <string name="pc_shortcuts_turn_off">Отключить</string>
+    <string name="pc_shortcuts_reset_one">Сбросить на значение по умолчанию</string>
+    <string name="pc_shortcuts_press">Нажмите новое сочетание клавиш</string>
+    <string name="pc_shortcuts_save">Сохранить</string>
+    <string name="pc_shortcuts_same">Это уже текущее сочетание клавиш.</string>
+    <string name="pc_shortcuts_need_modifier">Используйте Ctrl, Alt или Win вместе с клавишей.</string>
+    <string name="pc_shortcuts_reserved">%1$s зарезервировано системой. Попробуйте другое.</string>
+    <string name="pc_shortcuts_linux_app">%1$s используется сочетанием клавиш приложения Linux. Попробуйте другое.</string>
+    <string name="pc_shortcuts_in_use">%1$s используется для действия «%2$s».</string>
+    <string name="pc_shortcuts_replace_title">Заменить сочетание клавиш?</string>
+    <string name="pc_shortcuts_replace_message">%1$s используется для действия «%2$s». Оно будет перенесено на «%3$s».</string>
+    <string name="pc_shortcuts_replace">Заменить</string>
+    <string name="pc_shortcuts_failed">Не удалось сохранить это сочетание клавиш. Попробуйте другое.</string>
+    <string name="pc_shortcuts_category_system">Система</string>
+    <string name="pc_shortcuts_category_screenshots">Снимки экрана</string>
+    <string name="pc_shortcuts_category_windows">Окна</string>
+    <string name="pc_shortcuts_category_desktops">Рабочие столы</string>
+    <string name="pc_shortcuts_category_language">Язык клавиатуры</string>
+    <string name="pc_shortcuts_category_accessibility">Специальные возможности</string>
+    <string name="pc_shortcuts_category_other">Другое</string>
+    <string name="pc_shortcut_home">Перейти на главный экран</string>
+    <string name="pc_shortcut_back">Назад</string>
+    <string name="pc_shortcut_recents">Недавние приложения</string>
+    <string name="pc_shortcut_switch_apps">Переключение между приложениями</string>
+    <string name="pc_shortcut_all_apps">Открыть список приложений</string>
+    <string name="pc_shortcut_notifications">Уведомления</string>
+    <string name="pc_shortcut_quick_settings">Быстрые настройки</string>
+    <string name="pc_shortcut_clipboard">История буфера обмена</string>
+    <string name="pc_shortcut_game_hub">Открыть «Игры»</string>
+    <string name="pc_shortcut_game_replay">Сохранить повтор игры</string>
+    <string name="pc_shortcut_lock">Заблокировать экран</string>
+    <string name="pc_shortcut_settings">Открыть «Настройки»</string>
+    <string name="pc_shortcut_assistant">Открыть ассистента</string>
+    <string name="pc_shortcut_shortcut_list">Показать список сочетаний клавиш</string>
+    <string name="pc_shortcut_notes">Открыть заметки</string>
+    <string name="pc_shortcut_backlight_up">Ярче подсветка клавиатуры</string>
+    <string name="pc_shortcut_backlight_down">Тусклее подсветка клавиатуры</string>
+    <string name="pc_shortcut_contextual_cursor">Контекстный курсор</string>
+    <string name="pc_shortcut_contextual_input">Контекстный ввод</string>
+    <string name="pc_shortcut_bug_report">Создать отчёт об ошибке</string>
+    <string name="pc_shortcut_screenshot">Сделать снимок экрана</string>
+    <string name="pc_shortcut_screenshot_area">Снимок области экрана</string>
+    <string name="pc_shortcut_close_window">Закрыть окно</string>
+    <string name="pc_shortcut_maximize">Развернуть или восстановить</string>
+    <string name="pc_shortcut_minimize">Свернуть</string>
+    <string name="pc_shortcut_always_on_top">Поверх всех окон</string>
+    <string name="pc_shortcut_snap_left">Прикрепить слева</string>
+    <string name="pc_shortcut_snap_right">Прикрепить справа</string>
+    <string name="pc_shortcut_fullscreen">Полный экран</string>
+    <string name="pc_shortcut_next_display">Переместить на следующий дисплей</string>
+    <string name="pc_shortcut_split_left">Разделить экран, приложение слева</string>
+    <string name="pc_shortcut_split_right">Разделить экран, приложение справа</string>
+    <string name="pc_shortcut_leave_split">Выйти из разделённого экрана</string>
+    <string name="pc_shortcut_desktop_window">Открыть в окне</string>
+    <string name="pc_shortcut_desk_previous">Предыдущий рабочий стол</string>
+    <string name="pc_shortcut_desk_next">Следующий рабочий стол</string>
+    <string name="pc_shortcut_move_desk_previous">Переместить окно на предыдущий рабочий стол</string>
+    <string name="pc_shortcut_move_desk_next">Переместить окно на следующий рабочий стол</string>
+    <string name="pc_shortcut_language_next">Следующий язык</string>
+    <string name="pc_shortcut_language_previous">Предыдущий язык</string>
+    <string name="pc_shortcut_accessibility">Сочетание клавиш специальных возможностей</string>
+    <string name="pc_shortcut_reader">Программа чтения с экрана</string>
+    <string name="pc_shortcut_magnification">Увеличение</string>
+    <string name="pc_shortcut_select_to_speak">Озвучивание выбранного</string>
+    <string name="pc_shortcut_color_inversion">Инверсия цвета</string>
+    <string name="pc_shortcut_voice_access">Голосовой доступ</string>
+    <string name="pc_shortcut_sticky_keys">Залипание клавиш</string>
+    <string name="pc_shortcut_slow_keys">Медленные клавиши</string>
+    <string name="pc_shortcut_bounce_keys">Игнорирование дребезга клавиш</string>
+    <string name="pc_shortcut_mouse_keys">Управление мышью с клавиатуры</string>
+    <string name="pc_shortcut_other_action">Системное действие</string>
+    <string name="pc_key_win">Win</string>
+    <string name="pc_key_space">Пробел</string>
+    <string name="pc_key_left">Влево</string>
+    <string name="pc_key_right">Вправо</string>
+    <string name="pc_key_up">Вверх</string>
+    <string name="pc_key_down">Вниз</string>
+    <string name="pc_key_copilot">Клавиша Copilot</string>
+    <string name="pc_key_controller_home">Кнопка Home контроллера</string>
+
+    <!-- About device: the release stamp of the OTA and ISO file names and the edition -->
+    <string name="pc_version_title">Версия</string>
+    <string name="pc_version_summary">LineageOS for PCs <xliff:g id="stamp" example="20261216-1540">%1$s</xliff:g></string>
+    <string name="pc_version_summary_edition">LineageOS for PCs <xliff:g id="stamp" example="20261216-1540">%1$s</xliff:g>, <xliff:g id="edition" example="microG">%2$s</xliff:g></string>
+    <string name="pc_version_edition_microg">microG</string>
+    <string name="pc_version_edition_microg_google_apps">microG с приложениями Google</string>
+    <string name="pc_version_edition_gapps">Приложения Google</string>
+    <string name="pc_version_copied">Скопировано</string>
+    <string name="pc_version_keywords">LineageOS for PCs, версия, сборка, выпуск, обновление, редакция, microG, приложения Google</string>
+    <!-- An Ethernet port in Internet: its state, then its name (eth0). -->
+    <string name="pc_ethernet_port_summary"><xliff:g id="state">%1$s</xliff:g>, <xliff:g id="port">%2$s</xliff:g></string>
+    <!-- Accessibility > Audio: the chime once the PC has started (Settings.Global pc_startup_sound). -->
+    <string name="pc_startup_sound_title">Звук запуска</string>
+    <string name="pc_startup_sound_summary">Воспроизводит звук после запуска ПК.</string>
+    <string name="pc_startup_sound_screen_reader">С программой чтения с экрана</string>
+    <string name="pc_startup_sound_always">Всегда</string>
+    <string name="pc_startup_sound_never">Никогда</string>
+    <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
+    <string name="pc_touchpad_four_finger_desks_title">Свайп четырьмя пальцами переключает рабочие столы</string>
+    <string name="pc_touchpad_four_finger_desks_summary">Влево или вправо переключает на следующий рабочий стол. Если выключено, остаётся «Быстрое переключение».</string>
+</resources>
