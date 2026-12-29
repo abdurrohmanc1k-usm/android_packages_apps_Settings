@@ -10,13 +10,10 @@
     <string name="pc_modem_apn_hint">Пусто для автоматического</string>
     <string name="pc_modem_apn_save">Сохранить</string>
     <string name="pc_modem_apn_reset">Сбросить</string>
-    <string name="pc_modem_apn_field" translatable="false">APN</string>
     <string name="pc_modem_apn_user">Имя пользователя</string>
     <string name="pc_modem_apn_password">Пароль</string>
     <string name="pc_modem_apn_auth">Тип аутентификации</string>
-    <string name="pc_modem_apn_mcc" translatable="false">MCC</string>
     <string name="pc_modem_apn_mcc_hint">Пусто для любой SIM-карты</string>
-    <string name="pc_modem_apn_mnc" translatable="false">MNC</string>
     <string name="pc_modem_apn_type">Тип APN</string>
     <string name="pc_modem_apn_type_hint">Пусто или default для мобильных данных</string>
     <string name="pc_modem_apn_protocol">Протокол APN</string>
