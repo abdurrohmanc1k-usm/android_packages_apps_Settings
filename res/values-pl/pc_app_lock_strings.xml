@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 The LineageOS Project
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+         http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pc_app_lock_title">Blokada aplikacji</string>
+    <string name="pc_app_lock_summary">Pytaj o hasło przy otwieraniu wybranych aplikacji</string>
+    <string name="pc_app_lock_intro">Wybierz aplikacje, które pytają o hasło przy otwieraniu. Hasło blokady aplikacji to nie blokada ekranu.</string>
+    <string name="pc_app_lock_set_password">Ustaw hasło blokady aplikacji</string>
+    <string name="pc_app_lock_change_password">Zmień hasło</string>
+    <string name="pc_app_lock_remove_password">Usuń hasło</string>
+    <string name="pc_app_lock_remove_password_summary">Wyłącza blokadę i odblokowuje wszystkie aplikacje</string>
+    <string name="pc_app_lock_relock_title">Zablokuj ponownie</string>
+    <string name="pc_app_lock_apps_category">Aplikacje</string>
+    <string name="pc_app_lock_no_apps">Żadnej aplikacji nie można zablokować.</string>
+    <string name="pc_app_lock_enter_password">Wpisz hasło blokady aplikacji</string>
+    <string name="pc_app_lock_enter_current_password">Wpisz obecne hasło blokady aplikacji</string>
+    <string name="pc_app_lock_new_password_title">Nowe hasło blokady aplikacji</string>
+    <string name="pc_app_lock_password_hint">Hasło</string>
+    <string name="pc_app_lock_confirm_hint">Potwierdź hasło</string>
+    <string name="pc_app_lock_password_too_short">Użyj co najmniej 4 znaków.</string>
+    <string name="pc_app_lock_password_mismatch">Hasła nie są takie same.</string>
+    <string name="pc_app_lock_password_wrong">Nieprawidłowe hasło. Spróbuj ponownie.</string>
+    <plurals name="pc_app_lock_password_wait">
+        <item quantity="one">Zbyt wiele prób. Spróbuj ponownie za <xliff:g id="count">%d</xliff:g> sekundę.</item>
+        <item quantity="few">Zbyt wiele prób. Spróbuj ponownie za <xliff:g id="count">%d</xliff:g> sekundy.</item>
+        <item quantity="many">Zbyt wiele prób. Spróbuj ponownie za <xliff:g id="count">%d</xliff:g> sekund.</item>
+        <item quantity="other">Zbyt wiele prób. Spróbuj ponownie za <xliff:g id="count">%d</xliff:g> sekundy.</item>
+    </plurals>
+    <string name="pc_app_lock_forgot">Nie pamiętam hasła</string>
+    <string name="pc_app_lock_forgot_title">Usuń hasło blokady aplikacji</string>
+    <string name="pc_app_lock_forgot_message">Potwierdź blokadę ekranu, aby usunąć hasło blokady aplikacji.</string>
+    <string name="pc_app_lock_unavailable">Blokada aplikacji jest niedostępna. Spróbuj ponownie.</string>
+    <string-array name="pc_app_lock_relock_entries">
+        <item>Od razu</item>
+        <item>Po 5 sekundach</item>
+        <item>Po 30 sekundach</item>
+        <item>Po 1 minucie</item>
+        <item>Po 5 minutach</item>
+        <item>Po 15 minutach</item>
+        <item>Tylko po wyłączeniu ekranu</item>
+    </string-array>
+</resources>
