@@ -81,6 +81,13 @@
             settings:controller="com.android.settings.system.TabletModeAutoPreferenceController" />
 
         <SwitchPreferenceCompat
+            android:key="pc_tablet_mode_switch_ui"
+            android:title="@string/pc_tablet_mode_switch_ui_title"
+            android:summary="@string/pc_tablet_mode_switch_ui_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.TabletUiPreferenceController" />
+
+        <SwitchPreferenceCompat
             android:key="pc_touchscreen"
             android:title="@string/pc_touchscreen_title"
             android:summary="@string/pc_touchscreen_summary"
@@ -170,6 +177,13 @@
             android:summary="@string/pc_immersive_corner_buttons_summary"
             android:persistent="false"
             settings:controller="com.android.settings.system.PcImmersiveCornerButtonsPreferenceController" />
+
+        <SwitchPreferenceCompat
+            android:key="pc_linux_android_title_bar"
+            android:title="@string/pc_linux_title_bar_title"
+            android:summary="@string/pc_linux_title_bar_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcLinuxTitleBarPreferenceController" />
 
         <Preference
             android:key="pc_login_screen_settings"
