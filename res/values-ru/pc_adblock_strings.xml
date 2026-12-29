@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LineageOS for PCs: Ad blocking (packages/apps/PcAdBlock) and Root access (packages/apps/PcRoot) -->
+<resources>
+    <string name="pc_adblock_title">Блокировка рекламы</string>
+    <string name="pc_adblock_summary">Блокировать рекламу и трекеры во всех приложениях</string>
+    <string name="pc_adblock_switch_title">Блокировать рекламу и трекеры</string>
+    <string name="pc_adblock_switch_summary">Имена из ваших списков блокировки не загружаются ни в одном приложении.</string>
+    <string name="pc_adblock_status_title">Заблокированные домены</string>
+    <string name="pc_adblock_status">Доменов: %1$s. Обновлено: %2$s</string>
+    <string name="pc_adblock_never">никогда</string>
+    <string name="pc_adblock_update">Обновить сейчас</string>
+    <string name="pc_adblock_updating">Обновление…</string>
+    <string name="pc_adblock_lists_title">Списки блокировки</string>
+    <string name="pc_adblock_add_list">Добавить список блокировки</string>
+    <string name="pc_adblock_list_hint">https://example.com/hosts</string>
+    <string name="pc_adblock_list_on">Включён</string>
+    <string name="pc_adblock_list_off">Выключен</string>
+    <string name="pc_adblock_list_count">Доменов: %1$s</string>
+    <string name="pc_adblock_turn_on">Включить</string>
+    <string name="pc_adblock_turn_off">Выключить</string>
+    <string name="pc_adblock_remove">Удалить</string>
+    <string name="pc_adblock_add">Добавить</string>
+    <string name="pc_adblock_allow_title">Разрешённые домены</string>
+    <string name="pc_adblock_add_allow">Разрешить домен</string>
+    <string name="pc_adblock_remove_allow">Больше не разрешать этот домен?</string>
+    <string name="pc_adblock_block_title">Ваши заблокированные домены</string>
+    <string name="pc_adblock_add_block">Заблокировать домен</string>
+    <string name="pc_adblock_remove_block">Больше не блокировать этот домен?</string>
+    <string name="pc_adblock_domain_hint">example.com</string>
+    <string name="pc_adblock_unavailable">Блокировка рекламы не отвечает. Повторите попытку.</string>
+
+    <string name="pc_kernelsu_summary">Root для приложений, которым вы разрешили доступ в менеджере KernelSU. Изменения вступят в силу после перезагрузки.</string>
+    <string name="pc_root_title">Root-доступ</string>
+    <string name="pc_root_summary">Разрешить выбранным приложениям выполнять команды от имени root</string>
+    <string name="pc_root_switch_title">Разрешить root-доступ</string>
+    <string name="pc_root_switch_summary">По умолчанию выключено. Каждое приложение всё равно нужно разрешать отдельно.</string>
+    <string name="pc_root_confirm_title">Включить root-доступ?</string>
+    <string name="pc_root_confirm_message">Разрешённое вами приложение может изменить на этом устройстве что угодно. Разрешайте только приложения, которым доверяете.</string>
+    <string name="pc_root_confirm_on">Включить</string>
+    <string name="pc_root_manager_title">Диспетчер root</string>
+    <string name="pc_root_manager_summary">Приложения, запросившие root, решения и журнал</string>
+    <string name="pc_root_unavailable">Root-доступ не отвечает. Повторите попытку.</string>
+</resources>
