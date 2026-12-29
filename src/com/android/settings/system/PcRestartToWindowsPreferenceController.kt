@@ -34,9 +34,9 @@ class PcRestartToWindowsPreferenceController(context: Context, preferenceKey: St
     BasePreferenceController(context, preferenceKey) {
 
     override fun getAvailabilityStatus(): Int =
-        if (isAvailable()) AVAILABLE else UNSUPPORTED_ON_DEVICE
+        if (canRestartToWindows()) AVAILABLE else UNSUPPORTED_ON_DEVICE
 
-    private fun isAvailable(): Boolean =
+    private fun canRestartToWindows(): Boolean =
         SystemProperties.get(PROP_WINDOWS_ENTRY).isNotEmpty() &&
             mContext.packageManager.resolveActivity(
                 Intent(ACTION).setPackage(PACKAGE), 0) != null
