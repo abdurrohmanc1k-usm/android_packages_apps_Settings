@@ -42,7 +42,8 @@ import com.android.settingslib.search.SearchIndexable
 /**
  * Settings > System > Device for Play Store: the switch of the mobile mode, the device list, the
  * mode ("Selected apps" or "All apps") and its list: the apps that get the device, or the ones
- * that keep this PC. Below, the apps that also see an ARM processor. Under the device, its details,
+ * that keep this PC. Below, the apps that also see an ARM processor or a phone GPU; an app added
+ * there also gets the device. Under the device, its details,
  * each one editable, and the reset to the shipped values. Every change goes through
  * [MobileModeController], which also restarts the apps that change side.
  */
@@ -277,7 +278,9 @@ class MobileModeFragment : DashboardFragment() {
         AlertDialog.Builder(requireContext())
             .setTitle(R.string.pc_mobile_mode_add_app_title)
             .setItems(choices.map { it.second }.toTypedArray()) { _, index ->
-                saveApps(list, list.read() + choices[index].first)
+                val pkg = choices[index].first
+                list.onAdd(pkg)
+                saveApps(list, list.read() + pkg)
             }
             .setNegativeButton(android.R.string.cancel, null)
             .show()
@@ -300,6 +303,29 @@ class MobileModeFragment : DashboardFragment() {
             .filter { it.first !in taken }
             .distinctBy { it.first }
             .sortedBy { it.second.lowercase() }
+    }
+
+    // The ARM and phone GPU options only apply to an app that gets the device (#561): with
+    // "Selected apps" it joins that list, with "All apps" it leaves the exclusions.
+    private fun giveDevice(pkg: String) {
+        if (controller.isTarget(pkg, isSystemApp(pkg))) return
+        if (controller.isAllApps) {
+            controller.setExcludedPackages(controller.excludedPackages - pkg)
+            return
+        }
+        controller.setExtraPackages(controller.extraPackages + pkg)
+    }
+
+    // An app that can get the device in the current mode: any app with "Selected apps", the
+    // apps the user installed with "All apps". The Play packages are left out by the picker.
+    private fun canGetDevice(app: ApplicationInfo): Boolean =
+        !controller.isAllApps || (app.flags and ApplicationInfo.FLAG_SYSTEM) == 0
+
+    private fun isSystemApp(pkg: String): Boolean = try {
+        val flags = requireContext().packageManager.getApplicationInfo(pkg, 0).flags
+        (flags and ApplicationInfo.FLAG_SYSTEM) != 0
+    } catch (e: PackageManager.NameNotFoundException) {
+        false
     }
 
     private fun labelOf(pkg: String): String = try {
@@ -329,6 +355,9 @@ class MobileModeFragment : DashboardFragment() {
         fun save(packages: Set<String>)
 
         fun canAdd(app: ApplicationInfo): Boolean
+
+        /** Called before an app the user picked is saved to the list. */
+        fun onAdd(pkg: String) {}
     }
 
     /** The list under the mode. */
@@ -375,8 +404,9 @@ class MobileModeFragment : DashboardFragment() {
     }
 
     /**
-     * Apps that also see an ARM processor (games that refuse a PC processor). Only the apps that
-     * get the device can be added; a listed app that no longer gets it says so.
+     * Apps that also see an ARM processor (games that refuse a PC processor). Any app that can get
+     * the device can be added, and adding it gives it the device; a listed app that no longer gets
+     * it says so.
      */
     private inner class ArmApps : PackageList {
         override val title = R.string.pc_mobile_mode_arm_title
@@ -393,7 +423,9 @@ class MobileModeFragment : DashboardFragment() {
 
         override fun save(packages: Set<String>) = controller.setArmAbiPackages(packages)
 
-        override fun canAdd(app: ApplicationInfo) = isTarget(app)
+        override fun canAdd(app: ApplicationInfo) = canGetDevice(app)
+
+        override fun onAdd(pkg: String) = giveDevice(pkg)
 
         private fun isActive(pkg: String): Boolean = try {
             val app = requireContext().packageManager.getApplicationInfo(pkg, 0)
@@ -401,14 +433,12 @@ class MobileModeFragment : DashboardFragment() {
         } catch (e: PackageManager.NameNotFoundException) {
             false
         }
-
-        private fun isTarget(app: ApplicationInfo): Boolean = controller.isTarget(
-            app.packageName, (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0)
     }
 
     /**
-     * Apps that also see a phone GPU (#636). Same rules as [ArmApps]: only the apps that get the
-     * device can be added; a listed app that no longer gets it says so.
+     * Apps that also see a phone GPU (#636). Same rules as [ArmApps]: any app that can get the
+     * device can be added, and adding it gives it the device; a listed app that no longer gets it
+     * says so.
      */
     private inner class GpuApps : PackageList {
         override val title = R.string.pc_mobile_mode_gpu_title
@@ -425,8 +455,9 @@ class MobileModeFragment : DashboardFragment() {
 
         override fun save(packages: Set<String>) = controller.setGpuPackages(packages)
 
-        override fun canAdd(app: ApplicationInfo) = controller.isTarget(
-            app.packageName, (app.flags and ApplicationInfo.FLAG_SYSTEM) != 0)
+        override fun canAdd(app: ApplicationInfo) = canGetDevice(app)
+
+        override fun onAdd(pkg: String) = giveDevice(pkg)
 
         private fun isActive(pkg: String): Boolean = try {
             val app = requireContext().packageManager.getApplicationInfo(pkg, 0)
