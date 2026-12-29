@@ -268,6 +268,12 @@
     <!-- Wi-Fi preferences: Wi-Fi power saving (Settings.Global pc_wifi_power_save, #325) -->
     <string name="pc_wifi_power_save_title">Wi-Fi power saving</string>
     <string name="pc_wifi_power_save_summary">Saves battery. Turn off if games, streams or calls lag on Wi-Fi.</string>
+    <!-- Wi-Fi preferences: Wi-Fi Direct opt-in (persist.sys.pc.wifi_direct), applied at the next start -->
+    <string name="pc_wifi_direct_title">Wi-Fi Direct</string>
+    <string name="pc_wifi_direct_summary">Connect to nearby devices without a router. Takes effect after a restart.</string>
+    <string name="pc_wifi_direct_restart_title">Restart now to apply?</string>
+    <string name="pc_wifi_direct_restart">Restart</string>
+    <string name="pc_wifi_direct_later">Later</string>
     <!-- Settings > Keyboard > Physical keyboard > Keyboard shortcuts on a PC (#376) -->
     <string name="pc_shortcuts_entry_summary">Change, add or turn off system shortcuts</string>
     <string name="pc_shortcuts_view_all">See the list of shortcuts</string>

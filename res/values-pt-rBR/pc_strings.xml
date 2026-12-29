@@ -229,6 +229,11 @@
     <!-- Preferências de Wi-Fi: economia de energia do Wi-Fi (Settings.Global pc_wifi_power_save, #325) -->
     <string name="pc_wifi_power_save_title">Economia de energia do Wi-Fi</string>
     <string name="pc_wifi_power_save_summary">Economiza bateria. Desligue se jogos, transmissões ou chamadas travarem no Wi-Fi.</string>
+    <string name="pc_wifi_direct_title">Wi-Fi Direct</string>
+    <string name="pc_wifi_direct_summary">Conecta a dispositivos próximos sem roteador. Vale após reiniciar.</string>
+    <string name="pc_wifi_direct_restart_title">Reiniciar agora para aplicar?</string>
+    <string name="pc_wifi_direct_restart">Reiniciar</string>
+    <string name="pc_wifi_direct_later">Depois</string>
     <!-- Settings > Keyboard > Physical keyboard > Keyboard shortcuts on a PC (#376) -->
     <string name="pc_shortcuts_entry_summary">Altere, adicione ou desative atalhos do sistema</string>
     <string name="pc_shortcuts_view_all">Ver a lista de atalhos</string>

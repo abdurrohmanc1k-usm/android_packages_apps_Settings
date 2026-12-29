@@ -58,6 +58,14 @@
         android:key="install_credentials"
         android:title="@string/wifi_install_credentials"/>
 
+    <!-- pc: Wi-Fi Direct opt-in (persist.sys.pc.wifi_direct), only with a P2P radio and the device's rc file -->
+    <SwitchPreferenceCompat
+        android:key="pc_wifi_direct"
+        android:title="@string/pc_wifi_direct_title"
+        android:summary="@string/pc_wifi_direct_summary"
+        android:persistent="false"
+        settings:controller="com.android.settings.wifi.PcWifiDirectPreferenceController" />
+
     <Preference
         android:key="wifi_direct"
         android:title="@string/wifi_menu_p2p"

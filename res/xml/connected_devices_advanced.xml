@@ -92,6 +92,15 @@
         settings:useAdminDisabledSummary="true"
         settings:userRestriction="no_ultra_wideband_radio" />
 
+    <!-- LineageOS for PCs: the PCI tunnels switch of Connected devices > USB, reachable before a dock is plugged -->
+    <SwitchPreferenceCompat
+        android:key="pc_usb_pci_tunnel"
+        android:title="@string/usb_pci_tunnel_control"
+        android:summary="@string/usb_pci_tunnel_control_summary"
+        android:order="101"
+        android:persistent="false"
+        settings:controller="com.android.settings.connecteddevice.usb.PcPciTunnelingPreferenceController" />
+
     <com.android.settingslib.widget.UntitledPreferenceCategory
         android:key="virtual_device_list"
         android:order="99"
