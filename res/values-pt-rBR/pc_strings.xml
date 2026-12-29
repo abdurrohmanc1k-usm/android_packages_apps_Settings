@@ -78,6 +78,9 @@
     <string name="pc_power_profile_saving">Economia de energia</string>
     <string name="pc_power_profile_performance">Desempenho máximo</string>
 <string name="pc_power_profile_tile_label">Modo de energia</string>
+    <string name="pc_power_profile_ac_title">Desempenho na tomada</string>
+    <string name="pc_power_profile_battery_title">Desempenho na bateria</string>
+    <string name="pc_power_profile_battery_same">Igual a quando está na tomada</string>
     <string name="pc_power_button_title">Botão liga/desliga</string>
     <string name="pc_power_button_menu">Mostrar opções de energia</string>
     <string name="pc_power_button_shut_down">Desligar</string>
@@ -85,6 +88,11 @@
     <string name="pc_power_lid_lock">Bloquear a tela</string>
     <string name="pc_power_charge_limit_title">Proteger a bateria</string>
     <string name="pc_power_charge_limit_summary">Para de carregar em <xliff:g id="percentage" example="80%">%1$s</xliff:g></string>
+    <string name="pc_power_adaptive_charging_title">Carregamento adaptável</string>
+    <string name="pc_power_adaptive_charging_summary" formatted="false">Mantém a bateria em 80% e completa a carga antes da hora em que você costuma desconectar.</string>
+    <string name="pc_power_adaptive_charging_learning">Aprendendo quando você costuma desconectar.</string>
+    <string name="pc_power_adaptive_charging_full_by">Carga completa às <xliff:g id="time" example="07:10">%1$s</xliff:g></string>
+    <string name="pc_power_adaptive_charging_limit_on">Desligue Proteger a bateria para usar.</string>
     <!-- Configurações > Sistema > Energia: processador e refrigeração (Power HAL) -->
     <string name="pc_power_cpu_category">Processador</string>
     <string name="pc_power_cooling_category">Refrigeração</string>

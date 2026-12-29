@@ -89,6 +89,9 @@
     <string name="pc_power_profile_saving">Battery saving</string>
     <string name="pc_power_profile_performance">Performance</string>
     <string name="pc_power_profile_tile_label">Power mode</string>
+    <string name="pc_power_profile_ac_title">Performance when plugged in</string>
+    <string name="pc_power_profile_battery_title">Performance on battery</string>
+    <string name="pc_power_profile_battery_same">Same as plugged in</string>
     <string name="pc_power_button_title">Power button</string>
     <string name="pc_power_button_menu">Show power options</string>
     <string name="pc_power_button_shut_down">Shut down</string>
@@ -97,6 +100,13 @@
     <string name="pc_power_charge_limit_title">Protect the battery</string>
     <!-- %1$s: the charge limit, as a percentage (80%) -->
     <string name="pc_power_charge_limit_summary">Stop charging at <xliff:g id="percentage" example="80%">%1$s</xliff:g></string>
+    <!-- System > Power and Battery: adaptive charging (persist.sys.pc.power.adaptive_charging, Power HAL) -->
+    <string name="pc_power_adaptive_charging_title">Adaptive charging</string>
+    <string name="pc_power_adaptive_charging_summary" formatted="false">Holds the battery at 80% and charges to full before you usually unplug.</string>
+    <string name="pc_power_adaptive_charging_learning">Learning when you usually unplug.</string>
+    <!-- %1$s: the time the battery will be full (07:10) -->
+    <string name="pc_power_adaptive_charging_full_by">Charged by <xliff:g id="time" example="07:10">%1$s</xliff:g></string>
+    <string name="pc_power_adaptive_charging_limit_on">Turn off Protect the battery to use it.</string>
     <!-- Settings > System > Power: processor and cooling (Power HAL) -->
     <string name="pc_power_cpu_category">Processor</string>
     <string name="pc_power_cooling_category">Cooling</string>
