@@ -4,8 +4,6 @@
     <!-- System: remote access to this PC (packages/apps/PcRemote) -->
     <string name="remote_desktop_title">Удалённый рабочий стол</string>
     <string name="remote_desktop_summary">Разрешить другому компьютеру подключаться к этому</string>
-    <string name="remote_desktop_package" translatable="false">org.lineageos.pcremote</string>
-    <string name="remote_desktop_action" translatable="false">org.lineageos.pcremote.action.REMOTE_DESKTOP_SETTINGS</string>
 
     <!-- System > Taskbar: layout of the bar and what it shows -->
     <string name="pc_taskbar_title">Панель задач</string>
@@ -59,7 +57,6 @@
     <string name="pc_bar_status_category">Область состояния</string>
     <string name="pc_bar_status_bar_title">Часы, батарея и сеть</string>
     <string name="pc_bar_status_bar_summary">Открыть параметры строки состояния</string>
-    <string name="pc_bar_status_bar_action" translatable="false">org.lineageos.lineageparts.STATUS_BAR_SETTINGS</string>
     <string name="pc_media_chip_title">Медиаплеер на панели</string>
     <string name="pc_media_chip_summary">Показывать на панели, что воспроизводится, и кнопки управления.</string>
     <string name="pc_media_chip_centered_title">Центрировать медиаплеер</string>
@@ -158,9 +155,6 @@
     <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->
     <string name="network_manager_title">Диспетчер сети</string>
     <string name="network_manager_summary">Блокировать приложения и ограничивать их скорость</string>
-    <string name="network_manager_package" translatable="false">org.lineageos.pcnetwork</string>
-    <string name="network_manager_action" translatable="false">org.lineageos.pcnetwork.action.NETWORK_MANAGER</string>
-    <string name="network_manager_app_action" translatable="false">org.lineageos.pcnetwork.action.APP_RULES</string>
 
     <!-- System: tablet mode of a PC with a touchscreen, the built-in keyboard and touchpad turn off -->
     <string name="pc_tablet_mode_title">Режим планшета</string>
@@ -185,11 +179,6 @@
     <string name="pc_pointer_style_default_white">По умолчанию, белый</string>
     <string name="pc_pointer_style_tailed">С хвостиком</string>
     <string name="pc_pointer_style_tailed_white">С хвостиком, белый</string>
-
-    <!-- Connected devices: the phone link (packages/apps/CapivaConnect) -->
-    <string name="capiva_connect_title" translatable="false">CapivaConnect</string>
-    <string name="capiva_connect_package" translatable="false">org.lineageos.capivaconnect</string>
-    <string name="capiva_connect_action" translatable="false">org.lineageos.capivaconnect.action.SETTINGS</string>
 
     <!-- Display: the font of the system UI and the apps (PcFontSettings) -->
     <string name="pc_font_title">Шрифт</string>
@@ -347,4 +336,18 @@
     <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
     <string name="pc_touchpad_four_finger_desks_title">Свайп четырьмя пальцами переключает рабочие столы</string>
     <string name="pc_touchpad_four_finger_desks_summary">Влево или вправо переключает на следующий рабочий стол. Если выключено, остаётся «Быстрое переключение».</string>
+
+        <!-- Settings > System > Graphics: NVIDIA options, only when nouveau drives a GPU -->
+    <string name="pc_graphics_title">Графика</string>
+    <string name="pc_graphics_summary">Параметры видеокарты</string>
+    <string name="pc_graphics_summary_intel">Параметры графики Intel</string>
+    <string name="pc_gpu_reclock_title">Полная частота NVIDIA</string>
+    <string name="pc_gpu_reclock_summary">Работа видеокарт GeForce GTX 600 и 700 на полной частоте. Увеличивает энергопотребление.</string>
+    <string name="pc_gpu_nvk_older_title">Vulkan на старых видеокартах NVIDIA</string>
+    <string name="pc_gpu_nvk_older_summary">Включает Vulkan для видеокарт серий GeForce GTX 600–GTX 10. Вступит в силу после перезагрузки.</string>
+    <string name="pc_gpu_zink_title">OpenGL через Zink</string>
+    <string name="pc_gpu_zink_summary">Отрисовка OpenGL с помощью Vulkan на видеокартах GeForce RTX 20–40 и GTX 16. Вступит в силу после перезагрузки.</string>
+    <string name="pc_gpu_hasvk_gen7_title">Vulkan на Intel HD 2500–5000</string>
+    <string name="pc_gpu_hasvk_gen7_summary">Включает Vulkan для графики Intel HD 2500–5000. Некоторые игры могут закрываться. Вступит в силу после перезагрузки.</string>
 </resources>
+
