@@ -89,6 +89,9 @@
     <string name="pc_power_profile_saving">Battery saving</string>
     <string name="pc_power_profile_performance">Performance</string>
     <string name="pc_power_profile_tile_label">Power mode</string>
+    <string name="pc_power_profile_ac_title">Performance when plugged in</string>
+    <string name="pc_power_profile_battery_title">Performance on battery</string>
+    <string name="pc_power_profile_battery_same">Same as plugged in</string>
     <string name="pc_power_button_title">Power button</string>
     <string name="pc_power_button_menu">Show power options</string>
     <string name="pc_power_button_shut_down">Shut down</string>
@@ -97,6 +100,13 @@
     <string name="pc_power_charge_limit_title">Protect the battery</string>
     <!-- %1$s: the charge limit, as a percentage (80%) -->
     <string name="pc_power_charge_limit_summary">Stop charging at <xliff:g id="percentage" example="80%">%1$s</xliff:g></string>
+    <!-- System > Power and Battery: adaptive charging (persist.sys.pc.power.adaptive_charging, Power HAL) -->
+    <string name="pc_power_adaptive_charging_title">Adaptive charging</string>
+    <string name="pc_power_adaptive_charging_summary" formatted="false">Holds the battery at 80% and charges to full before you usually unplug.</string>
+    <string name="pc_power_adaptive_charging_learning">Learning when you usually unplug.</string>
+    <!-- %1$s: the time the battery will be full (07:10) -->
+    <string name="pc_power_adaptive_charging_full_by">Charged by <xliff:g id="time" example="07:10">%1$s</xliff:g></string>
+    <string name="pc_power_adaptive_charging_limit_on">Turn off Protect the battery to use it.</string>
     <!-- Settings > System > Power: processor and cooling (Power HAL) -->
     <string name="pc_power_cpu_category">Processor</string>
     <string name="pc_power_cooling_category">Cooling</string>
@@ -167,6 +177,13 @@
     <string name="pc_bootlog_summary">Show the system log while the computer starts. Off, the LineageOS animation shows instead.</string>
     <string name="pc_allow_old_apps_title">Install old apps</string>
     <string name="pc_allow_old_apps_summary">Lets apps made for old Android versions install and run. They may be less safe.</string>
+    <!-- System: the arm64 translator's optimized inter-region ABI (persist.sys.pc.arm.inter_region_abi, #700) -->
+    <string name="pc_arm_inter_region_abi_title">Faster ARM translation (experimental)</string>
+    <string name="pc_arm_inter_region_abi_summary">May make ARM apps and games faster, or less stable. Applies after a restart.</string>
+    <string name="pc_arm_inter_region_abi_restart">Restart to apply the change.</string>
+    <!-- System: Restart to Windows (PcInstaller), on PCs whose startup menu also starts Windows -->
+    <string name="pc_restart_to_windows_title">Restart to Windows</string>
+    <string name="pc_restart_to_windows_summary">Starts Windows once. The next restart opens LineageOS again.</string>
     <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->
     <string name="network_manager_title">Network manager</string>
     <string name="network_manager_summary">Block apps and limit their bandwidth</string>
@@ -197,6 +214,10 @@
     <string name="pc_pointer_style_default_white">Default, white</string>
     <string name="pc_pointer_style_tailed">With tail</string>
     <string name="pc_pointer_style_tailed_white">With tail, white</string>
+    <!-- Mouse and touchpad: Smart pointer (Settings.Secure pc_smart_pointer_enabled), only where PcSmartPointer is installed -->
+    <string name="pc_smart_pointer_title">Smart pointer</string>
+    <string name="pc_smart_pointer_summary">Shake the pointer or press Meta+G to act on what is under it.</string>
+    <string name="pc_smart_pointer_preferences">Smart pointer preferences</string>
 
     <!-- Connected devices: the phone link (packages/apps/CapivaConnect) -->
     <string name="capiva_connect_title" translatable="false">CapivaConnect</string>
@@ -250,6 +271,12 @@
     <!-- Wi-Fi preferences: Wi-Fi power saving (Settings.Global pc_wifi_power_save, #325) -->
     <string name="pc_wifi_power_save_title">Wi-Fi power saving</string>
     <string name="pc_wifi_power_save_summary">Saves battery. Turn off if games, streams or calls lag on Wi-Fi.</string>
+    <!-- Wi-Fi preferences: Wi-Fi Direct opt-in (persist.sys.pc.wifi_direct), applied at the next start -->
+    <string name="pc_wifi_direct_title">Wi-Fi Direct</string>
+    <string name="pc_wifi_direct_summary">Connect to nearby devices without a router. Takes effect after a restart.</string>
+    <string name="pc_wifi_direct_restart_title">Restart now to apply?</string>
+    <string name="pc_wifi_direct_restart">Restart</string>
+    <string name="pc_wifi_direct_later">Later</string>
     <!-- Settings > Keyboard > Physical keyboard > Keyboard shortcuts on a PC (#376) -->
     <string name="pc_shortcuts_entry_summary">Change, add or turn off system shortcuts</string>
     <string name="pc_shortcuts_view_all">See the list of shortcuts</string>
@@ -373,4 +400,8 @@
     <string name="pc_gpu_zink_summary">Draws OpenGL with Vulkan on GeForce RTX 20 to 40 and GTX 16 cards. Applies after a restart.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan on Intel HD 2500 to 5000</string>
     <string name="pc_gpu_hasvk_gen7_summary">Turns on Vulkan for Intel HD 2500 to 5000 graphics. Some games may close with it on. Applies after a restart.</string>
+
+    <!-- Security: USB protection while locked (persist.sys.pc.usb_lock.enabled, device usblock/) -->
+    <string name="pc_usb_lock_title">Block new USB devices while locked</string>
+    <string name="pc_usb_lock_summary">Keyboards and mice still work. Other devices plugged in while the screen is locked work after you unlock.</string>
 </resources>

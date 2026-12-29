@@ -60,6 +60,14 @@
             android:title="@string/security_settings_biometric_preference_title"
             android:summary="@string/summary_placeholder"
             settings:keywords="@string/keywords_biometric_settings" />
+
+        <!-- LineageOS for PCs: USB protection while locked (device usblock/) -->
+        <SwitchPreferenceCompat
+            android:key="pc_usb_lock"
+            android:title="@string/pc_usb_lock_title"
+            android:summary="@string/pc_usb_lock_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.security.UsbLockPreferenceController" />
     </PreferenceCategory>
 
     <Preference

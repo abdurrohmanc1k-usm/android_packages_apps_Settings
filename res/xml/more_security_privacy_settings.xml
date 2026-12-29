@@ -147,6 +147,15 @@
         android:key="security_category"
         android:title="@string/security_header" />
 
+    <!-- LineageOS for PCs: USB protection while locked (device usblock/), in the security section -->
+    <SwitchPreferenceCompat
+        android:order="205"
+        android:key="pc_usb_lock"
+        android:title="@string/pc_usb_lock_title"
+        android:summary="@string/pc_usb_lock_summary"
+        android:persistent="false"
+        settings:controller="com.android.settings.security.UsbLockPreferenceController" />
+
     <Preference
         android:order="230"
         android:key="content_protection_preference"

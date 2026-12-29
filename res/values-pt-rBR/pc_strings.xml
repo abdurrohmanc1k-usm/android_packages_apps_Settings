@@ -78,6 +78,9 @@
     <string name="pc_power_profile_saving">Economia de energia</string>
     <string name="pc_power_profile_performance">Desempenho máximo</string>
 <string name="pc_power_profile_tile_label">Modo de energia</string>
+    <string name="pc_power_profile_ac_title">Desempenho na tomada</string>
+    <string name="pc_power_profile_battery_title">Desempenho na bateria</string>
+    <string name="pc_power_profile_battery_same">Igual a quando está na tomada</string>
     <string name="pc_power_button_title">Botão liga/desliga</string>
     <string name="pc_power_button_menu">Mostrar opções de energia</string>
     <string name="pc_power_button_shut_down">Desligar</string>
@@ -85,6 +88,11 @@
     <string name="pc_power_lid_lock">Bloquear a tela</string>
     <string name="pc_power_charge_limit_title">Proteger a bateria</string>
     <string name="pc_power_charge_limit_summary">Para de carregar em <xliff:g id="percentage" example="80%">%1$s</xliff:g></string>
+    <string name="pc_power_adaptive_charging_title">Carregamento adaptável</string>
+    <string name="pc_power_adaptive_charging_summary" formatted="false">Mantém a bateria em 80% e completa a carga antes da hora em que você costuma desconectar.</string>
+    <string name="pc_power_adaptive_charging_learning">Aprendendo quando você costuma desconectar.</string>
+    <string name="pc_power_adaptive_charging_full_by">Carga completa às <xliff:g id="time" example="07:10">%1$s</xliff:g></string>
+    <string name="pc_power_adaptive_charging_limit_on">Desligue Proteger a bateria para usar.</string>
     <!-- Configurações > Sistema > Energia: processador e refrigeração (Power HAL) -->
     <string name="pc_power_cpu_category">Processador</string>
     <string name="pc_power_cooling_category">Refrigeração</string>
@@ -149,6 +157,11 @@
     <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia. Desligado, aparece a animação do LineageOS.</string>
     <string name="pc_allow_old_apps_title">Instalar apps antigos</string>
     <string name="pc_allow_old_apps_summary">Permite instalar e abrir apps feitos para versões antigas do Android. Eles podem ser menos seguros.</string>
+    <string name="pc_arm_inter_region_abi_title">Tradução ARM mais rápida (experimental)</string>
+    <string name="pc_arm_inter_region_abi_summary">Pode deixar apps e jogos ARM mais rápidos, ou menos estáveis. Vale após reiniciar.</string>
+    <string name="pc_arm_inter_region_abi_restart">Reinicie para aplicar a mudança.</string>
+    <string name="pc_restart_to_windows_title">Reiniciar no Windows</string>
+    <string name="pc_restart_to_windows_summary">Inicia o Windows uma vez. A próxima reinicialização abre o LineageOS de novo.</string>
     <string name="network_manager_title">Gerenciador de rede</string>
     <string name="network_manager_summary">Bloqueie apps e limite a banda deles</string>
 
@@ -168,6 +181,9 @@
     <string name="pc_pointer_style_default_white">Padrão, branco</string>
     <string name="pc_pointer_style_tailed">Com cauda</string>
     <string name="pc_pointer_style_tailed_white">Com cauda, branco</string>
+    <string name="pc_smart_pointer_title">Ponteiro inteligente</string>
+    <string name="pc_smart_pointer_summary">Sacuda o ponteiro ou aperte Meta+G para agir sobre o que está embaixo dele.</string>
+    <string name="pc_smart_pointer_preferences">Preferências do ponteiro inteligente</string>
 
     <!-- Tela: a fonte da interface e dos apps (PcFontSettings) -->
     <string name="pc_font_title">Fonte</string>
@@ -215,6 +231,11 @@
     <!-- Preferências de Wi-Fi: economia de energia do Wi-Fi (Settings.Global pc_wifi_power_save, #325) -->
     <string name="pc_wifi_power_save_title">Economia de energia do Wi-Fi</string>
     <string name="pc_wifi_power_save_summary">Economiza bateria. Desligue se jogos, transmissões ou chamadas travarem no Wi-Fi.</string>
+    <string name="pc_wifi_direct_title">Wi-Fi Direct</string>
+    <string name="pc_wifi_direct_summary">Conecta a dispositivos próximos sem roteador. Vale após reiniciar.</string>
+    <string name="pc_wifi_direct_restart_title">Reiniciar agora para aplicar?</string>
+    <string name="pc_wifi_direct_restart">Reiniciar</string>
+    <string name="pc_wifi_direct_later">Depois</string>
     <!-- Settings > Keyboard > Physical keyboard > Keyboard shortcuts on a PC (#376) -->
     <string name="pc_shortcuts_entry_summary">Altere, adicione ou desative atalhos do sistema</string>
     <string name="pc_shortcuts_view_all">Ver a lista de atalhos</string>
@@ -333,4 +354,7 @@
     <string name="pc_gpu_zink_summary">Desenha o OpenGL com Vulkan nas placas GeForce RTX 20 a 40 e GTX 16. Vale após reiniciar.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan na Intel HD 2500 a 5000</string>
     <string name="pc_gpu_hasvk_gen7_summary">Ativa o Vulkan nos gráficos Intel HD 2500 a 5000. Alguns jogos podem fechar com ele ligado. Vale após reiniciar.</string>
+
+    <string name="pc_usb_lock_title">Bloquear novos dispositivos USB com a tela bloqueada</string>
+    <string name="pc_usb_lock_summary">Teclados e mouses continuam funcionando. Outros dispositivos conectados com a tela bloqueada funcionam depois do desbloqueio.</string>
 </resources>

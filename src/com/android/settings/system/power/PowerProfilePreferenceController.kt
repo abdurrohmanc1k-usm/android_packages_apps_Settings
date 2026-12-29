@@ -18,9 +18,12 @@ package com.android.settings.system.power
 
 import android.content.Context
 
+import androidx.preference.Preference
+
 /**
  * Performance mode, read by the Power HAL. Shows only the modes the HAL offers in
- * vendor.pc.power.profiles, and nothing when it offers none.
+ * vendor.pc.power.profiles, and nothing when it offers none. Its title says "when plugged in" once the
+ * battery has a mode of its own ([PowerProfileBatteryPreferenceController]).
  */
 class PowerProfilePreferenceController(context: Context, preferenceKey: String) :
     PowerListPreferenceController(context, preferenceKey) {
@@ -33,4 +36,9 @@ class PowerProfilePreferenceController(context: Context, preferenceKey: String) 
     override fun readValue(): String = PowerProfiles.current()
 
     override fun writeValue(value: String): Boolean = PowerProfiles.write(value)
+
+    override fun updateState(preference: Preference) {
+        preference.setTitle(PowerProfiles.pluggedInTitle())
+        super.updateState(preference)
+    }
 }

@@ -23,11 +23,14 @@ import com.android.settings.R
 /**
  * The performance modes the Power HAL offers and the one chosen, shared by the Power page and the
  * Quick Settings tile. The HAL lists what this PC can apply in vendor.pc.power.profiles; the choice
- * is persist.sys.pc.power.profile, which the HAL reads.
+ * is persist.sys.pc.power.profile, which the HAL reads. persist.sys.pc.power.profile_battery, unset by
+ * default, is a mode of its own while the PC runs on its battery; the HAL switches between the two when
+ * it is plugged in or unplugged.
  */
 object PowerProfiles {
     private const val PROP_OFFERED = "vendor.pc.power.profiles"
     private const val PROP_PROFILE = "persist.sys.pc.power.profile"
+    private const val PROP_PROFILE_BATTERY = "persist.sys.pc.power.profile_battery"
     const val BALANCED = "balanced"
 
     /** Stored value to label, in the order shown. */
@@ -54,4 +57,16 @@ object PowerProfiles {
 
     /** Returns whether the value was stored. */
     fun write(value: String): Boolean = runCatching { SystemProperties.set(PROP_PROFILE, value) }.isSuccess
+
+    /** The mode on battery; empty when the PC keeps one mode for both. */
+    fun currentOnBattery(): String = SystemProperties.get(PROP_PROFILE_BATTERY)
+
+    /** Returns whether the value was stored; an empty value clears it (init allows that for any type). */
+    fun writeOnBattery(value: String): Boolean =
+        runCatching { SystemProperties.set(PROP_PROFILE_BATTERY, value) }.isSuccess
+
+    /** The title of the main choice: it names the power source once the battery has a mode of its own. */
+    fun pluggedInTitle(): Int =
+        if (currentOnBattery() in offered()) R.string.pc_power_profile_ac_title
+        else R.string.pc_power_profile_title
 }

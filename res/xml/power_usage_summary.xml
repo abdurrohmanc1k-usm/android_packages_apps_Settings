@@ -100,6 +100,13 @@
             android:persistent="false"
             settings:searchable="false"
             settings:controller="com.android.settings.system.power.ChargeLimitPreferenceController" />
+        <!-- LineageOS for PCs: adaptive charging, also in System > Power -->
+        <SwitchPreferenceCompat
+            android:key="battery_pc_adaptive_charging"
+            android:title="@string/pc_power_adaptive_charging_title"
+            android:persistent="false"
+            settings:searchable="false"
+            settings:controller="com.android.settings.system.power.AdaptiveChargingPreferenceController" />
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <com.android.settingslib.widget.UntitledPreferenceCategory
