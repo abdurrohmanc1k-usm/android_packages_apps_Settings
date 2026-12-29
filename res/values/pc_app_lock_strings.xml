@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 The LineageOS Project
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+         http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+<!-- LineageOS for PCs: Settings > Privacy > App lock (PcAppLockFragment) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pc_app_lock_title">App lock</string>
+    <string name="pc_app_lock_summary">Ask for a password to open the apps you choose</string>
+    <string name="pc_app_lock_intro">Choose apps that ask for a password when they open. The app lock password is not your screen lock.</string>
+    <string name="pc_app_lock_set_password">Set app lock password</string>
+    <string name="pc_app_lock_change_password">Change password</string>
+    <string name="pc_app_lock_remove_password">Remove password</string>
+    <string name="pc_app_lock_remove_password_summary">Turns app lock off and unlocks all apps</string>
+    <string name="pc_app_lock_relock_title">Lock again</string>
+    <string name="pc_app_lock_apps_category">Apps</string>
+    <string name="pc_app_lock_no_apps">No apps can be locked.</string>
+
+    <string name="pc_app_lock_enter_password">Enter the app lock password</string>
+    <string name="pc_app_lock_enter_current_password">Enter the current app lock password</string>
+    <string name="pc_app_lock_new_password_title">New app lock password</string>
+    <string name="pc_app_lock_password_hint">Password</string>
+    <string name="pc_app_lock_confirm_hint">Confirm password</string>
+    <string name="pc_app_lock_password_too_short">Use at least 4 characters.</string>
+    <string name="pc_app_lock_password_mismatch">The passwords do not match.</string>
+    <string name="pc_app_lock_password_wrong">Wrong password. Try again.</string>
+    <plurals name="pc_app_lock_password_wait">
+        <item quantity="one">Too many tries. Try again in <xliff:g id="count">%d</xliff:g> second.</item>
+        <item quantity="other">Too many tries. Try again in <xliff:g id="count">%d</xliff:g> seconds.</item>
+    </plurals>
+    <string name="pc_app_lock_forgot">Forgot password</string>
+    <string name="pc_app_lock_forgot_title">Remove the app lock password</string>
+    <string name="pc_app_lock_forgot_message">Confirm your screen lock to remove the app lock password.</string>
+    <string name="pc_app_lock_unavailable">App lock is not available. Try again.</string>
+
+    <string-array name="pc_app_lock_relock_entries">
+        <item>Right away</item>
+        <item>After 5 seconds</item>
+        <item>After 30 seconds</item>
+        <item>After 1 minute</item>
+        <item>After 5 minutes</item>
+        <item>After 15 minutes</item>
+        <item>Only when the screen turns off</item>
+    </string-array>
+    <!-- Milliseconds, -1 = only when the screen turns off (IAppLockCredentialService). -->
+    <string-array name="pc_app_lock_relock_values" translatable="false">
+        <item>0</item>
+        <item>5000</item>
+        <item>30000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>-1</item>
+    </string-array>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 The LineageOS Project
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+         http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+
+<!-- LineageOS for PCs: Settings > Privacy > App lock. PcAppLockFragment shows the password rows and
+     the apps once the app lock password is entered, and only the intro and "Set app lock password"
+     before one is set. -->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="pc_app_lock_settings_screen"
+    android:title="@string/pc_app_lock_title">
+
+    <Preference
+        android:key="pc_app_lock_intro"
+        android:summary="@string/pc_app_lock_intro"
+        android:selectable="false"
+        settings:searchable="false" />
+
+    <Preference
+        android:key="pc_app_lock_set_password"
+        android:title="@string/pc_app_lock_set_password"
+        settings:isPreferenceVisible="false" />
+
+    <Preference
+        android:key="pc_app_lock_change_password"
+        android:title="@string/pc_app_lock_change_password"
+        settings:isPreferenceVisible="false" />
+
+    <Preference
+        android:key="pc_app_lock_remove_password"
+        android:title="@string/pc_app_lock_remove_password"
+        android:summary="@string/pc_app_lock_remove_password_summary"
+        settings:isPreferenceVisible="false" />
+
+    <ListPreference
+        android:key="pc_app_lock_relock"
+        android:title="@string/pc_app_lock_relock_title"
+        android:entries="@array/pc_app_lock_relock_entries"
+        android:entryValues="@array/pc_app_lock_relock_values"
+        android:summary="%s"
+        android:persistent="false"
+        settings:isPreferenceVisible="false" />
+
+    <PreferenceCategory
+        android:key="pc_app_lock_apps"
+        android:title="@string/pc_app_lock_apps_category"
+        settings:isPreferenceVisible="false" />
+</PreferenceScreen>

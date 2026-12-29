@@ -49,6 +49,14 @@
         android:summary="@string/permissions_usage_summary"
         settings:controller="com.android.settings.privacy.PrivacyHubPreferenceController"/>
 
+    <!-- LineageOS for PCs: app lock with its own password -->
+    <Preference
+        android:key="pc_app_lock"
+        android:title="@string/pc_app_lock_title"
+        android:summary="@string/pc_app_lock_summary"
+        android:fragment="com.android.settings.privacy.applock.PcAppLockFragment"
+        settings:controller="com.android.settings.privacy.applock.PcAppLockEntryPreferenceController"/>
+
     <!-- App permissions -->
     <Preference
         android:key="privacy_manage_perms"
