@@ -171,6 +171,9 @@
     <string name="pc_pointer_style_default_white">Padrão, branco</string>
     <string name="pc_pointer_style_tailed">Com cauda</string>
     <string name="pc_pointer_style_tailed_white">Com cauda, branco</string>
+    <string name="pc_smart_pointer_title">Ponteiro inteligente</string>
+    <string name="pc_smart_pointer_summary">Sacuda o ponteiro ou aperte Meta+G para agir sobre o que está embaixo dele.</string>
+    <string name="pc_smart_pointer_preferences">Preferências do ponteiro inteligente</string>
 
     <!-- Tela: a fonte da interface e dos apps (PcFontSettings) -->
     <string name="pc_font_title">Fonte</string>

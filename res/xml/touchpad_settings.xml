@@ -25,6 +25,23 @@
         settings:controller="com.android.settings.inputmethod.TouchpadTapToClickPreferenceController"
         android:order="10"/>
 
+    <!-- LineageOS for PCs: Smart pointer (packages/apps/PcSmartPointer), only where the app is installed -->
+    <SwitchPreferenceCompat
+        android:key="pc_smart_pointer"
+        android:title="@string/pc_smart_pointer_title"
+        android:summary="@string/pc_smart_pointer_summary"
+        android:persistent="false"
+        android:order="11"
+        settings:controller="com.android.settings.system.PcSmartPointerPreferenceController" />
+
+    <Preference
+        android:key="pc_smart_pointer_preferences"
+        android:title="@string/pc_smart_pointer_preferences"
+        android:order="12"
+        settings:controller="com.android.settings.system.PcSmartPointerPreferencesController">
+        <intent android:action="org.lineageos.pcsmartpointer.action.SETTINGS" />
+    </Preference>
+
     <SwitchPreferenceCompat
         android:key="touchpad_reverse_scrolling"
         android:title="@string/trackpad_reverse_scrolling_title"

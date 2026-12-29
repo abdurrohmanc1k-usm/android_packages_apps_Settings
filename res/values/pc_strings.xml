@@ -201,6 +201,10 @@
     <string name="pc_pointer_style_default_white">Default, white</string>
     <string name="pc_pointer_style_tailed">With tail</string>
     <string name="pc_pointer_style_tailed_white">With tail, white</string>
+    <!-- Mouse and touchpad: Smart pointer (Settings.Secure pc_smart_pointer_enabled), only where PcSmartPointer is installed -->
+    <string name="pc_smart_pointer_title">Smart pointer</string>
+    <string name="pc_smart_pointer_summary">Shake the pointer or press Meta+G to act on what is under it.</string>
+    <string name="pc_smart_pointer_preferences">Smart pointer preferences</string>
 
     <!-- Connected devices: the phone link (packages/apps/CapivaConnect) -->
     <string name="capiva_connect_title" translatable="false">CapivaConnect</string>
