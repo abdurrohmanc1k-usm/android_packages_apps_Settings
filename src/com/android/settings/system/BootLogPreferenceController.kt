@@ -23,13 +23,16 @@ import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.core.TogglePreferenceController
 
-/** Whether the boot animation is the live log (pc-bootlog reads the property when it starts). */
+/**
+ * Whether the boot shows the live system log instead of the boot animation (pc-bootlog reads the property when it
+ * starts). Off unless set to "1": the boot animation is the default.
+ */
 class BootLogPreferenceController(context: Context, preferenceKey: String) :
     TogglePreferenceController(context, preferenceKey) {
 
     override fun getAvailabilityStatus(): Int = AVAILABLE
 
-    override fun isChecked(): Boolean = SystemProperties.get(PROPERTY, "1") != "0"
+    override fun isChecked(): Boolean = SystemProperties.get(PROPERTY, "0") == "1"
 
     override fun setChecked(isChecked: Boolean): Boolean {
         SystemProperties.set(PROPERTY, if (isChecked) "1" else "0")

@@ -156,7 +156,7 @@
     <string name="pc_touchpad_scroll_speed_make_slower_desc">减慢滚动速度</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">启动日志</string>
-    <string name="pc_bootlog_summary">开机时显示系统日志。关闭时则显示 LineageOS 启动动画。</string>
+    <string name="pc_bootlog_summary">开机时显示系统日志，取代开机动画。</string>
     <string name="pc_allow_old_apps_title">安装旧版应用</string>
     <string name="pc_allow_old_apps_summary">允许安装和运行面向旧版 Android 开发的应用，可能存在安全风险。</string>
     <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->

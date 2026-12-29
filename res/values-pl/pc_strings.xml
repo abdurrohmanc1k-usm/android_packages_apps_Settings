@@ -137,7 +137,7 @@
     <string name="pc_touchpad_three_finger_swipe_back">Cofnij</string>
     <string name="pc_touchpad_three_finger_swipe_switch">Przełączaj pulpity</string>
     <string name="pc_bootlog_title">Dziennik rozruchu</string>
-    <string name="pc_bootlog_summary">Wyświetlaj dziennik systemowy podczas uruchamiania komputera. Po wyłączeniu wyświetlana jest animacja LineageOS.</string>
+    <string name="pc_bootlog_summary">Wyświetlaj dziennik systemowy podczas uruchamiania komputera zamiast animacji rozruchu.</string>
     <string name="pc_allow_old_apps_title">Instalowanie starszych aplikacji</string>
     <string name="pc_allow_old_apps_summary">Zezwala na instalowanie i uruchamianie aplikacji przeznaczonych dla starszych wersji Androida. Mogą być mniej bezpieczne.</string>
     <string name="network_manager_title">Menedżer sieci</string>

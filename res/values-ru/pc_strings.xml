@@ -149,7 +149,7 @@
     <string name="pc_touchpad_three_finger_swipe_switch">Переключать рабочие столы</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">Журнал загрузки</string>
-    <string name="pc_bootlog_summary">Показывать системный журнал при запуске компьютера. Если выключено, показывается анимация LineageOS.</string>
+    <string name="pc_bootlog_summary">Показывать системный журнал при запуске компьютера вместо анимации загрузки.</string>
     <string name="pc_allow_old_apps_title">Установка старых приложений</string>
     <string name="pc_allow_old_apps_summary">Позволяет устанавливать и запускать приложения, созданные для старых версий Android. Они могут быть менее безопасны.</string>
     <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->

@@ -154,7 +154,7 @@
     <string name="pc_touchpad_three_finger_swipe_switch">Trocar de área de trabalho</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">Log de inicialização</string>
-    <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia. Desligado, aparece a animação do LineageOS.</string>
+    <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia, no lugar da animação de inicialização.</string>
     <string name="pc_allow_old_apps_title">Instalar apps antigos</string>
     <string name="pc_allow_old_apps_summary">Permite instalar e abrir apps feitos para versões antigas do Android. Eles podem ser menos seguros.</string>
     <string name="pc_arm_inter_region_abi_title">Tradução ARM mais rápida (experimental)</string>
