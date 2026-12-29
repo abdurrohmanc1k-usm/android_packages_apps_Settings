@@ -181,6 +181,9 @@
     <string name="pc_arm_inter_region_abi_title">Faster ARM translation (experimental)</string>
     <string name="pc_arm_inter_region_abi_summary">May make ARM apps and games faster, or less stable. Applies after a restart.</string>
     <string name="pc_arm_inter_region_abi_restart">Restart to apply the change.</string>
+    <!-- System: Restart to Windows (PcInstaller), on PCs whose startup menu also starts Windows -->
+    <string name="pc_restart_to_windows_title">Restart to Windows</string>
+    <string name="pc_restart_to_windows_summary">Starts Windows once. The next restart opens LineageOS again.</string>
     <!-- Settings > Network & internet and App info: per-app network manager (packages/apps/PcNetwork) -->
     <string name="network_manager_title">Network manager</string>
     <string name="network_manager_summary">Block apps and limit their bandwidth</string>

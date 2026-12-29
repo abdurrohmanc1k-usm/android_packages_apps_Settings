@@ -44,6 +44,17 @@
             settings:controller="com.android.settings.system.SystemUpdatePreferenceController">
             <intent android:action="android.settings.SYSTEM_UPDATE_SETTINGS"/>
         </Preference>
+
+        <!-- LineageOS for PCs: Restart to Windows (PcInstaller), only when the startup menu can start Windows once -->
+        <Preference
+            android:key="pc_restart_to_windows"
+            android:title="@string/pc_restart_to_windows_title"
+            android:summary="@string/pc_restart_to_windows_summary"
+            android:icon="@drawable/ic_settings_power"
+            settings:controller="com.android.settings.system.PcRestartToWindowsPreferenceController">
+            <intent android:action="org.lineageos.pcinstaller.action.RESTART_TO_WINDOWS"
+                android:targetPackage="org.lineageos.pcinstaller"/>
+        </Preference>
     </PreferenceCategory>
 
     <PreferenceCategory
