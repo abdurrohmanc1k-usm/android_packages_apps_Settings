@@ -79,6 +79,13 @@
             android:persistent="false"
             settings:controller="com.android.settings.system.PcTaskbarAutoHidePreferenceController" />
 
+        <SwitchPreferenceCompat
+            android:key="pc_taskbar_folders"
+            android:title="@string/pc_taskbar_folders_title"
+            android:summary="@string/pc_taskbar_folders_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcTaskbarFoldersPreferenceController" />
+
         <ListPreference
             android:key="pc_nav_buttons_side"
             android:title="@string/pc_nav_buttons_side_title"
@@ -112,6 +119,14 @@
             android:summary="@string/pc_top_bar_autohide_summary"
             android:persistent="false"
             settings:controller="com.android.settings.system.PcTopBarAutoHidePreferenceController" />
+
+        <!-- For both bars, on every display. -->
+        <SwitchPreferenceCompat
+            android:key="pc_autohide_maximized_only"
+            android:title="@string/pc_autohide_maximized_title"
+            android:summary="@string/pc_autohide_maximized_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcAutoHideMaximizedPreferenceController" />
 
         <SwitchPreferenceCompat
             android:key="pc_ui_blur"
@@ -171,6 +186,13 @@
             android:summary="@string/pc_clock_before_status_summary"
             android:persistent="false"
             settings:controller="com.android.settings.system.PcClockBeforeStatusPreferenceController" />
+
+        <SwitchPreferenceCompat
+            android:key="pc_status_power_icon"
+            android:title="@string/pc_status_power_icon_title"
+            android:summary="@string/pc_status_power_icon_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcPowerIconPreferenceController" />
 
         <Preference
             android:key="pc_bar_status_bar"

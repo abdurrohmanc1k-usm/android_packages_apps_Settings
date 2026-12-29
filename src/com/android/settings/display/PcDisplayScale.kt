@@ -28,7 +28,8 @@ import kotlin.math.abs
 /**
  * The scale of the screen as a desktop shows it (Settings > Display > Scale): a percentage of the
  * 160 dpi that init.pc.rc gives a PC, or Automatic, which picks the step closest to the monitor's
- * physical dpi. It sets the forced density of the internal display.
+ * physical dpi. It sets the forced density of the internal display. 80% and 90% make a compact
+ * screen; Automatic never picks them.
  */
 object PcDisplayScale {
 
@@ -37,15 +38,27 @@ object PcDisplayScale {
 
     const val AUTO = "auto"
 
-    /** Percent to density, 100% being 160 dpi. */
+    /** A density set elsewhere (Display size, wm density) that no choice gives. Never applied. */
+    const val CUSTOM = "custom"
+
+    /** Percent to density, 100% being 160 dpi: the steps Automatic picks from. */
     val STEPS: Map<String, Int> =
         linkedMapOf("100" to 160, "125" to 200, "150" to 240, "175" to 280, "200" to 320)
 
-    fun keys(): List<String> = listOf(AUTO) + STEPS.keys
+    /** Below 100%, for a compact screen: only a choice of the person, never Automatic's. */
+    private val COMPACT_STEPS: Map<String, Int> = linkedMapOf("80" to 128, "90" to 144)
+
+    /** Every percent the list offers, smallest first. */
+    private val CHOICES: Map<String, Int> = COMPACT_STEPS + STEPS
+
+    fun keys(): List<String> = listOf(AUTO) + CHOICES.keys
 
     fun label(context: Context, key: String): String =
-        if (key == AUTO) context.getString(R.string.pc_scale_auto)
-        else context.getString(R.string.pc_scale_percent, key)
+        when (key) {
+            AUTO -> context.getString(R.string.pc_scale_auto)
+            CUSTOM -> context.getString(R.string.pc_scale_custom, currentDensity(context))
+            else -> context.getString(R.string.pc_scale_percent, key)
+        }
 
     /** The step closest to the monitor's physical dpi. */
     fun autoDensity(context: Context): Int =
@@ -53,24 +66,24 @@ object PcDisplayScale {
 
     fun currentDensity(context: Context): Int = metrics(context).densityDpi
 
-    /** The picked key while it still describes the screen; else the step of the density in use. */
+    /**
+     * The picked key while it still describes the screen; else the choice of the density in use, or
+     * [CUSTOM] when none gives it.
+     */
     fun currentKey(context: Context): String {
         val density = currentDensity(context)
         val picked = Settings.Secure.getString(context.contentResolver, SETTING)
-        val pickedDensity = if (picked == AUTO) autoDensity(context) else STEPS[picked]
+        val pickedDensity = if (picked == AUTO) autoDensity(context) else CHOICES[picked]
         return when {
             picked != null && pickedDensity == density -> picked
-            else -> STEPS.entries.firstOrNull { it.value == density }?.key ?: ""
+            else -> CHOICES.entries.firstOrNull { it.value == density }?.key ?: CUSTOM
         }
     }
 
-    fun currentLabel(context: Context): String =
-        currentKey(context).let {
-            if (it.isEmpty()) "${currentDensity(context)} dpi" else label(context, it)
-        }
+    fun currentLabel(context: Context): String = label(context, currentKey(context))
 
     fun apply(context: Context, key: String) {
-        val density = if (key == AUTO) autoDensity(context) else STEPS[key] ?: return
+        val density = if (key == AUTO) autoDensity(context) else CHOICES[key] ?: return
         Settings.Secure.putString(context.contentResolver, SETTING, key)
         DisplayDensityConfiguration.setForcedDisplayDensity(Display.DEFAULT_DISPLAY, density)
     }

@@ -6,6 +6,10 @@
 
     <string name="pc_taskbar_title">Barra de tarefas</string>
     <string name="pc_taskbar_summary">Layout e área de status</string>
+    <string name="pc_linux_title_bar_title">Barra de título do Android nos apps Linux</string>
+    <string name="pc_linux_title_bar_summary">As janelas Linux abertas a partir de agora recebem a barra de título do Android e encaixam ao arrastá-la. Alguns apps também mostram a própria.</string>
+    <string name="pc_immersive_corner_buttons_title">Botões da janela em tela cheia</string>
+    <string name="pc_immersive_corner_buttons_summary">Leve o ponteiro ao canto superior direito para mostrar minimizar, restaurar e fechar.</string>
     <string name="pc_bar_layout_category">Layout</string>
     <string name="pc_bar_layout_two_bars">Duas barras</string>
     <string name="pc_bar_layout_single_bar">Barra única</string>
@@ -35,10 +39,14 @@
     <string name="pc_heads_up_follow_bar_summary">Mostra as notificações novas acima da barra, na parte de baixo da tela.</string>
     <string name="pc_bar_hide_button_title">Botão de ocultar</string>
     <string name="pc_bar_hide_button_summary">Adiciona um botão ao lado de Voltar, Início e Visão geral que oculta a barra de tarefas.</string>
+    <string name="pc_taskbar_folders_title">Pastas de apps na barra de tarefas</string>
+    <string name="pc_taskbar_folders_summary">Solte um app sobre outro app fixado para criar uma pasta.</string>
     <string name="pc_taskbar_autohide_title">Ocultar a barra de tarefas automaticamente</string>
     <string name="pc_taskbar_autohide_summary">Esconde a barra de tarefas até o ponteiro chegar à borda de baixo da tela. Na barra única e no layout clássico, a barra inteira some.</string>
     <string name="pc_top_bar_autohide_title">Ocultar a barra superior automaticamente</string>
     <string name="pc_top_bar_autohide_summary">Esconde a barra superior até o ponteiro chegar à borda de cima da tela.</string>
+    <string name="pc_autohide_maximized_title">Ocultar só com janela maximizada</string>
+    <string name="pc_autohide_maximized_summary">Uma barra com ocultação automática fica visível até uma janela ocupar a tela inteira, e aparece e some deslizando.</string>
     <string name="pc_ui_blur_title">Transparência e desfoque</string>
     <string name="pc_ui_blur_summary">Barra de tarefas, barra superior, painéis e biblioteca de apps translúcidos, com o fundo desfocado</string>
     <string name="pc_ui_blur_summary_paused">Pausado pela Economia de bateria ou por Reduzir efeitos de desfoque</string>
@@ -58,6 +66,8 @@
     <string name="pc_media_chip_centered_summary">Mostra no meio da barra superior quando houver espaço. Só no layout de duas barras.</string>
     <string name="pc_clock_before_status_title">Relógio antes do ícone de rede</string>
     <string name="pc_clock_before_status_summary">Barra única e layout Clássico. O relógio vai para a esquerda dos ícones de status.</string>
+    <string name="pc_status_power_icon_title">Ícone de energia na barra</string>
+    <string name="pc_status_power_icon_summary">Mostra o símbolo de energia ao lado dos ícones de status.</string>
 
     <string name="pc_power_title">Energia</string>
     <string name="pc_power_summary">Botão liga/desliga e desempenho</string>
@@ -176,6 +186,7 @@
     <!-- Tela: escala (PcScaleSettings) e resolução (PcResolutionSettings) -->
     <string name="pc_scale_title">Escala</string>
     <string name="pc_scale_auto">Automática</string>
+    <string name="pc_scale_custom">Personalizada (%1$d dpi)</string>
     <string name="pc_scale_percent">%s%%</string>
     <string name="pc_resolution_title">Resolução</string>
     <string name="pc_refresh_rate_title">Taxa de atualização</string>
@@ -310,4 +321,16 @@
     <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
     <string name="pc_touchpad_four_finger_desks_title">Deslizar com quatro dedos alterna áreas de trabalho</string>
     <string name="pc_touchpad_four_finger_desks_summary">Para os lados, vai para a área de trabalho vizinha. Desligado, usa a troca rápida.</string>
+
+    <string name="pc_graphics_title">Gráficos</string>
+    <string name="pc_graphics_summary">Opções da placa de vídeo</string>
+    <string name="pc_graphics_summary_intel">Opções da Intel</string>
+    <string name="pc_gpu_reclock_title">Reclocking da NVIDIA</string>
+    <string name="pc_gpu_reclock_summary">Faz as placas GeForce GTX 600 e 700 rodarem na velocidade máxima. Usa mais energia.</string>
+    <string name="pc_gpu_nvk_older_title">Vulkan em placas NVIDIA antigas</string>
+    <string name="pc_gpu_nvk_older_summary">Ativa o Vulkan nas placas GeForce GTX 600 a GTX 10. Vale após reiniciar.</string>
+    <string name="pc_gpu_zink_title">OpenGL pelo Zink</string>
+    <string name="pc_gpu_zink_summary">Desenha o OpenGL com Vulkan nas placas GeForce RTX 20 a 40 e GTX 16. Vale após reiniciar.</string>
+    <string name="pc_gpu_hasvk_gen7_title">Vulkan na Intel HD 2500 a 5000</string>
+    <string name="pc_gpu_hasvk_gen7_summary">Ativa o Vulkan nos gráficos Intel HD 2500 a 5000. Alguns jogos podem fechar com ele ligado. Vale após reiniciar.</string>
 </resources>

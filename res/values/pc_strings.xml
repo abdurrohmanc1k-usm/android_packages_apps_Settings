@@ -10,6 +10,12 @@
     <!-- System > Taskbar: layout of the bar and what it shows -->
     <string name="pc_taskbar_title">Taskbar</string>
     <string name="pc_taskbar_summary">Layout and status area</string>
+    <!-- System: Linux apps' windows (packages/apps/PcWayland) -->
+    <string name="pc_linux_title_bar_title">Android title bar on Linux apps</string>
+    <string name="pc_linux_title_bar_summary">Linux windows opened from now on get Android\'s title bar and snap when you drag it. Some apps also show their own.</string>
+    <!-- System: a window in full screen shows its header with the pointer in the top right corner (#531) -->
+    <string name="pc_immersive_corner_buttons_title">Window buttons in full screen</string>
+    <string name="pc_immersive_corner_buttons_summary">Move the pointer to the top right corner to show minimize, restore and close.</string>
     <string name="pc_bar_layout_category">Layout</string>
     <string name="pc_bar_layout_two_bars">Two bars</string>
     <string name="pc_bar_layout_single_bar">Single bar</string>
@@ -42,10 +48,14 @@
     <string name="pc_heads_up_follow_bar_summary">Show new notifications above the bar, at the bottom of the screen.</string>
     <string name="pc_bar_hide_button_title">Hide button</string>
     <string name="pc_bar_hide_button_summary">Add a button next to Back, Home and Overview that hides the taskbar.</string>
+    <string name="pc_taskbar_folders_title">App folders on the taskbar</string>
+    <string name="pc_taskbar_folders_summary">Drop an app on another pinned app to make a folder.</string>
     <string name="pc_taskbar_autohide_title">Auto hide the taskbar</string>
     <string name="pc_taskbar_autohide_summary">Hide the taskbar until the pointer reaches the bottom edge of the screen. In the single bar and classic layouts, the whole bar hides.</string>
     <string name="pc_top_bar_autohide_title">Auto hide the top bar</string>
     <string name="pc_top_bar_autohide_summary">Hide the top bar until the pointer reaches the top edge of the screen.</string>
+    <string name="pc_autohide_maximized_title">Auto hide only for maximized windows</string>
+    <string name="pc_autohide_maximized_summary">A bar set to auto hide stays visible until a window fills the screen, and slides in and out.</string>
     <string name="pc_ui_blur_title">Transparency and blur</string>
     <string name="pc_ui_blur_summary">Translucent taskbar, top bar, panels and app library, with the background blurred</string>
     <string name="pc_ui_blur_summary_paused">Paused by Battery Saver or Reduce blur effects</string>
@@ -66,6 +76,8 @@
     <string name="pc_media_chip_centered_summary">Show it in the middle of the top bar when there is room. Two bars layout only.</string>
     <string name="pc_clock_before_status_title">Clock before the network icon</string>
     <string name="pc_clock_before_status_summary">Single bar and Classic layout. The clock moves to the left of the status icons.</string>
+    <string name="pc_status_power_icon_title">Power icon on the bar</string>
+    <string name="pc_status_power_icon_summary">Show the power symbol next to the status icons.</string>
 
     <!-- System > Power: power button, lid, performance and battery charge limit -->
     <string name="pc_power_title">Power</string>
@@ -209,6 +221,7 @@
     <!-- Display: scale (PcScaleSettings) and resolution (PcResolutionSettings) -->
     <string name="pc_scale_title">Scale</string>
     <string name="pc_scale_auto">Automatic</string>
+    <string name="pc_scale_custom">Custom (%1$d dpi)</string>
     <string name="pc_scale_percent">%s%%</string>
     <string name="pc_resolution_title">Resolution</string>
     <string name="pc_refresh_rate_title">Refresh rate</string>
@@ -347,4 +360,17 @@
     <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
     <string name="pc_touchpad_four_finger_desks_title">Four-finger swipe switches desks</string>
     <string name="pc_touchpad_four_finger_desks_summary">Left or right switches to the next desk. Off keeps Quick Switch.</string>
+
+    <!-- Settings > System > Graphics: NVIDIA options, only when nouveau drives a GPU -->
+    <string name="pc_graphics_title">Graphics</string>
+    <string name="pc_graphics_summary">Graphics card options</string>
+    <string name="pc_graphics_summary_intel">Intel graphics options</string>
+    <string name="pc_gpu_reclock_title">NVIDIA reclocking</string>
+    <string name="pc_gpu_reclock_summary">Runs GeForce GTX 600 and 700 cards at full speed. Uses more power.</string>
+    <string name="pc_gpu_nvk_older_title">Vulkan on older NVIDIA cards</string>
+    <string name="pc_gpu_nvk_older_summary">Turns on Vulkan for GeForce GTX 600 to GTX 10 cards. Applies after a restart.</string>
+    <string name="pc_gpu_zink_title">OpenGL through Zink</string>
+    <string name="pc_gpu_zink_summary">Draws OpenGL with Vulkan on GeForce RTX 20 to 40 and GTX 16 cards. Applies after a restart.</string>
+    <string name="pc_gpu_hasvk_gen7_title">Vulkan on Intel HD 2500 to 5000</string>
+    <string name="pc_gpu_hasvk_gen7_summary">Turns on Vulkan for Intel HD 2500 to 5000 graphics. Some games may close with it on. Applies after a restart.</string>
 </resources>

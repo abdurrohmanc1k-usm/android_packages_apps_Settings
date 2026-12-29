@@ -22,7 +22,10 @@ import com.android.settings.R
 import com.android.settings.widget.RadioButtonPickerFragment
 import com.android.settingslib.widget.CandidateInfo
 
-/** Settings > Display > Scale: Automatic, 100%, 125%, 150%, 175% or 200%. */
+/**
+ * Settings > Display > Scale: Automatic, 80% to 200%. A density no choice gives (set with Display
+ * size) shows as a checked Custom row that cannot be picked.
+ */
 class PcScaleSettings : RadioButtonPickerFragment() {
 
     // A LineageOS for PCs page: no metrics category of its own.
@@ -30,8 +33,13 @@ class PcScaleSettings : RadioButtonPickerFragment() {
 
     override fun getPreferenceScreenResId(): Int = R.xml.pc_scale_settings
 
-    override fun getCandidates(): List<CandidateInfo> =
-        PcDisplayScale.keys().map { ScaleCandidate(PcDisplayScale.label(requireContext(), it), it) }
+    override fun getCandidates(): List<CandidateInfo> {
+        val context = requireContext()
+        val choices = PcDisplayScale.keys().map { ScaleCandidate(PcDisplayScale.label(context, it), it) }
+        if (PcDisplayScale.currentKey(context) != PcDisplayScale.CUSTOM) return choices
+        val custom = PcDisplayScale.CUSTOM
+        return choices + ScaleCandidate(PcDisplayScale.label(context, custom), custom, isEnabled = false)
+    }
 
     override fun getDefaultKey(): String = PcDisplayScale.currentKey(requireContext())
 
@@ -40,8 +48,11 @@ class PcScaleSettings : RadioButtonPickerFragment() {
         return true
     }
 
-    private class ScaleCandidate(private val label: String, private val key: String) :
-        CandidateInfo(true) {
+    private class ScaleCandidate(
+        private val label: String,
+        private val key: String,
+        isEnabled: Boolean = true,
+    ) : CandidateInfo(isEnabled) {
         override fun loadLabel(): CharSequence = label
 
         override fun loadIcon(): Drawable? = null

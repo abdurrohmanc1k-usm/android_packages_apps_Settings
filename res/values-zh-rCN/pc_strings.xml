@@ -8,6 +8,10 @@
     <!-- System > Taskbar: layout of the bar and what it shows -->
     <string name="pc_taskbar_title">任务栏</string>
     <string name="pc_taskbar_summary">布局和状态区域</string>
+    <string name="pc_linux_title_bar_title">Linux 应用使用 Android 标题栏</string>
+    <string name="pc_linux_title_bar_summary">此后打开的 Linux 窗口会使用 Android 标题栏，拖动标题栏即可贴靠。部分应用也会显示自己的标题栏。</string>
+    <string name="pc_immersive_corner_buttons_title">全屏时显示窗口按钮</string>
+    <string name="pc_immersive_corner_buttons_summary">将指针移到右上角，即可显示最小化、还原和关闭按钮。</string>
     <string name="pc_bar_layout_category">布局</string>
     <string name="pc_bar_layout_two_bars">双栏</string>
     <string name="pc_bar_layout_single_bar">单栏</string>
@@ -39,6 +43,8 @@
     <string name="pc_heads_up_follow_bar_summary">在屏幕底部的任务栏上方显示新通知。</string>
     <string name="pc_bar_hide_button_title">隐藏按钮</string>
     <string name="pc_bar_hide_button_summary">在返回、主页和概览按钮旁添加用于隐藏任务栏的按钮。</string>
+    <string name="pc_taskbar_folders_title">任务栏应用文件夹</string>
+    <string name="pc_taskbar_folders_summary">将应用拖放到另一个固定应用上即可创建文件夹。</string>
     <string name="pc_taskbar_autohide_title">自动隐藏任务栏</string>
     <string name="pc_taskbar_autohide_summary">自动隐藏任务栏，将指针移至屏幕底部边缘时显示。在单栏和经典布局下，整个栏都会隐藏。</string>
     <string name="pc_top_bar_autohide_title">自动隐藏顶部栏</string>
@@ -62,6 +68,8 @@
     <string name="pc_media_chip_centered_summary">空间充足时在顶部栏正中显示。仅适用于双栏布局。</string>
     <string name="pc_clock_before_status_title">时钟位于网络图标之前</string>
     <string name="pc_clock_before_status_summary">适用于单栏和经典布局，将时钟移至状态图标左侧。</string>
+    <string name="pc_status_power_icon_title">栏上显示电源图标</string>
+    <string name="pc_status_power_icon_summary">在状态图标旁显示电源符号。</string>
 
     <!-- System > Power: power button, lid, performance and battery charge limit -->
     <string name="pc_power_title">电源</string>
@@ -142,6 +150,10 @@
     <string name="pc_touchpad_three_finger_swipe_desks">在应用中返回，在应用外切换桌面</string>
     <string name="pc_touchpad_three_finger_swipe_back">返回</string>
     <string name="pc_touchpad_three_finger_swipe_switch">切换桌面</string>
+    <!-- Settings > System > Touchpad: scroll speed, separate from the cursor speed (#534) -->
+    <string name="pc_touchpad_scroll_speed_title">滚动速度</string>
+    <string name="pc_touchpad_scroll_speed_make_faster_desc">加快滚动速度</string>
+    <string name="pc_touchpad_scroll_speed_make_slower_desc">减慢滚动速度</string>
     <!-- Settings > System -->
     <string name="pc_bootlog_title">启动日志</string>
     <string name="pc_bootlog_summary">开机时显示系统日志。关闭时则显示 LineageOS 启动动画。</string>
@@ -156,6 +168,8 @@
     <string name="pc_tablet_mode_summary">关闭内置键盘和触控板，以便游戏显示触控按键。</string>
     <string name="pc_tablet_mode_auto_title">翻转时启用平板模式</string>
     <string name="pc_tablet_mode_auto_summary">在二合一设备上，将屏幕向后翻转时开启平板模式，展开时关闭。</string>
+    <string name="pc_tablet_mode_switch_ui_title">触控优先平板界面</string>
+    <string name="pc_tablet_mode_switch_ui_summary">开启平板模式时使用全屏应用和触控优先界面。</string>
 
     <!-- System: the built-in touchscreen, on or off (a damaged panel can touch by itself) -->
     <string name="pc_touchscreen_title">触摸屏</string>
@@ -190,6 +204,7 @@
     <!-- Display: scale (PcScaleSettings) and resolution (PcResolutionSettings) -->
     <string name="pc_scale_title">缩放比例</string>
     <string name="pc_scale_auto">自动</string>
+    <string name="pc_scale_custom">自定义 (%1$d dpi)</string>
     <string name="pc_scale_percent">%s%%</string>
     <string name="pc_resolution_title">分辨率</string>
     <string name="pc_refresh_rate_title">刷新率</string>
@@ -329,4 +344,16 @@
     <!-- Settings > System > Touchpad: four fingers left or right switch desks (#486) -->
     <string name="pc_touchpad_four_finger_desks_title">四指滑动切换桌面</string>
     <string name="pc_touchpad_four_finger_desks_summary">左右滑动切换到相邻桌面。关闭时使用快速切换。</string>
+
+    <string name="pc_graphics_title">图形</string>
+    <string name="pc_graphics_summary">显卡选项</string>
+    <string name="pc_graphics_summary_intel">Intel 显卡选项</string>
+    <string name="pc_gpu_reclock_title">NVIDIA 频率调节</string>
+    <string name="pc_gpu_reclock_summary">让 GeForce GTX 600 和 700 显卡全速运行。耗电更多。</string>
+    <string name="pc_gpu_nvk_older_title">旧款 NVIDIA 显卡上的 Vulkan</string>
+    <string name="pc_gpu_nvk_older_summary">为 GeForce GTX 600 至 GTX 10 显卡开启 Vulkan。重启后生效。</string>
+    <string name="pc_gpu_zink_title">通过 Zink 运行 OpenGL</string>
+    <string name="pc_gpu_zink_summary">在 GeForce RTX 20 至 40 和 GTX 16 显卡上用 Vulkan 绘制 OpenGL。重启后生效。</string>
+    <string name="pc_gpu_hasvk_gen7_title">在 Intel HD 2500 至 5000 上使用 Vulkan</string>
+    <string name="pc_gpu_hasvk_gen7_summary">为 Intel HD 2500 至 5000 显卡开启 Vulkan。开启后部分游戏可能会关闭。重启后生效。</string>
 </resources>
