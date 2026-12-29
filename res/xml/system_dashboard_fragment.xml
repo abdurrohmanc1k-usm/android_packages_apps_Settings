@@ -241,6 +241,13 @@
             settings:controller="com.android.settings.system.PcAllowOldAppsPreferenceController" />
 
         <SwitchPreferenceCompat
+            android:key="pc_arm_inter_region_abi"
+            android:title="@string/pc_arm_inter_region_abi_title"
+            android:summary="@string/pc_arm_inter_region_abi_summary"
+            android:persistent="false"
+            settings:controller="com.android.settings.system.PcArmInterRegionAbiPreferenceController" />
+
+        <SwitchPreferenceCompat
             android:key="pc_kernelsu"
             android:title="@string/pc_kernelsu_title"
             android:summary="@string/pc_kernelsu_summary"

@@ -149,6 +149,9 @@
     <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia. Desligado, aparece a animação do LineageOS.</string>
     <string name="pc_allow_old_apps_title">Instalar apps antigos</string>
     <string name="pc_allow_old_apps_summary">Permite instalar e abrir apps feitos para versões antigas do Android. Eles podem ser menos seguros.</string>
+    <string name="pc_arm_inter_region_abi_title">Tradução ARM mais rápida (experimental)</string>
+    <string name="pc_arm_inter_region_abi_summary">Pode deixar apps e jogos ARM mais rápidos, ou menos estáveis. Vale após reiniciar.</string>
+    <string name="pc_arm_inter_region_abi_restart">Reinicie para aplicar a mudança.</string>
     <string name="network_manager_title">Gerenciador de rede</string>
     <string name="network_manager_summary">Bloqueie apps e limite a banda deles</string>
 
