@@ -381,4 +381,8 @@
     <string name="pc_gpu_zink_summary">Draws OpenGL with Vulkan on GeForce RTX 20 to 40 and GTX 16 cards. Applies after a restart.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan on Intel HD 2500 to 5000</string>
     <string name="pc_gpu_hasvk_gen7_summary">Turns on Vulkan for Intel HD 2500 to 5000 graphics. Some games may close with it on. Applies after a restart.</string>
+
+    <!-- Security: USB protection while locked (persist.sys.pc.usb_lock.enabled, device usblock/) -->
+    <string name="pc_usb_lock_title">Block new USB devices while locked</string>
+    <string name="pc_usb_lock_summary">Keyboards and mice still work. Other devices plugged in while the screen is locked work after you unlock.</string>
 </resources>

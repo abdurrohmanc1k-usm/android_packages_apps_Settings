@@ -339,4 +339,7 @@
     <string name="pc_gpu_zink_summary">Desenha o OpenGL com Vulkan nas placas GeForce RTX 20 a 40 e GTX 16. Vale após reiniciar.</string>
     <string name="pc_gpu_hasvk_gen7_title">Vulkan na Intel HD 2500 a 5000</string>
     <string name="pc_gpu_hasvk_gen7_summary">Ativa o Vulkan nos gráficos Intel HD 2500 a 5000. Alguns jogos podem fechar com ele ligado. Vale após reiniciar.</string>
+
+    <string name="pc_usb_lock_title">Bloquear novos dispositivos USB com a tela bloqueada</string>
+    <string name="pc_usb_lock_summary">Teclados e mouses continuam funcionando. Outros dispositivos conectados com a tela bloqueada funcionam depois do desbloqueio.</string>
 </resources>
