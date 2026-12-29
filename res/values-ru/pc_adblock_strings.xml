@@ -29,7 +29,6 @@
     <string name="pc_adblock_domain_hint">example.com</string>
     <string name="pc_adblock_unavailable">Блокировка рекламы не отвечает. Повторите попытку.</string>
 
-    <string name="pc_kernelsu_title" translatable="false">KernelSU</string>
     <string name="pc_kernelsu_summary">Root для приложений, которым вы разрешили доступ в менеджере KernelSU. Изменения вступят в силу после перезагрузки.</string>
     <string name="pc_root_title">Root-доступ</string>
     <string name="pc_root_summary">Разрешить выбранным приложениям выполнять команды от имени root</string>
@@ -41,5 +40,4 @@
     <string name="pc_root_manager_title">Диспетчер root</string>
     <string name="pc_root_manager_summary">Приложения, запросившие root, решения и журнал</string>
     <string name="pc_root_unavailable">Root-доступ не отвечает. Повторите попытку.</string>
-    <string name="pc_root_package" translatable="false">org.lineageos.pcroot</string>
 </resources>
