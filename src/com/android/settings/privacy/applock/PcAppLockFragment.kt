@@ -26,6 +26,7 @@ import android.graphics.drawable.Drawable
 import android.os.Bundle
 import android.util.Log
 import android.view.View
+import android.view.inputmethod.InputMethodManager
 import android.widget.Toast
 import androidx.preference.ListPreference
 import androidx.preference.Preference
@@ -268,15 +269,35 @@ class PcAppLockFragment : DashboardFragment() {
         runOnWorker({ findLockableApps(context) }) { apps -> drawApps(apps ?: emptyList()) }
     }
 
+    /**
+     * An app already locked stays listed even when it is one of [findUnsafePackages], so the lock can
+     * still be turned off.
+     */
     private fun findLockableApps(context: Context): List<LockableApp> {
         val pm = context.packageManager
+        val unsafe = findUnsafePackages(context)
         return pm.getInstalledApplications(APP_LOCK_INFO)
-            .filter { it.isAppLockSupported && it.packageName != context.packageName }
+            .filter { it.isAppLockSupported && (it.isAppLockEnabled || it.packageName !in unsafe) }
             .map { info ->
                 LockableApp(info.packageName, info.loadLabel(pm), info.loadIcon(pm),
                     info.isAppLockEnabled)
             }
             .sortedBy { it.label.toString().lowercase() }
+    }
+
+    /**
+     * Apps whose lock would get in the way of unlocking: every keyboard (the password is typed with
+     * one), every home app, SystemUI, PcLogin and Settings itself.
+     */
+    private fun findUnsafePackages(context: Context): Set<String> {
+        val keyboards = context.getSystemService(InputMethodManager::class.java)
+            ?.inputMethodList.orEmpty()
+            .map { it.packageName }
+        val home = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME)
+        val launchers = context.packageManager
+            .queryIntentActivities(home, PackageManager.ResolveInfoFlags.of(0))
+            .map { it.activityInfo.packageName }
+        return (keyboards + launchers + ALWAYS_UNSAFE + context.packageName).toSet()
     }
 
     private fun drawApps(apps: List<LockableApp>) {
@@ -375,6 +396,7 @@ class PcAppLockFragment : DashboardFragment() {
         private const val APP_KEY_PREFIX = "pc_app_lock_app:"
         private val MANAGE_KEYS =
             listOf(KEY_CHANGE_PASSWORD, KEY_REMOVE_PASSWORD, KEY_RELOCK, KEY_APPS)
+        private val ALWAYS_UNSAFE = listOf("com.android.systemui", "org.lineageos.pclogin")
         private val APP_LOCK_INFO =
             PackageManager.ApplicationInfoFlags.of(PackageManager.GET_APP_LOCK_INFO)
 
